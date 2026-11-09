@@ -12,7 +12,7 @@
 <h2 align="center">About me</h2>
 
 <p align="center">
-  <img src="assets/about.svg" alt="Python class describing Mehtab Hussain: Python backend developer and AI/ML intern at AbramSoft, Lahore" width="100%">
+  <img src="assets/about.svg" alt="Python class describing Mehtab Hussain: Python backend developer and AI/ML intern at AbramSoft (Pvt) Ltd, Lahore" width="100%">
 </p>
 
 I'm a Python backend developer and Computer Science undergraduate from Lahore, currently an **AI/ML intern at AbramSoft**. I build backend apps with Flask and FastAPI, analyse data with Pandas, and I'm now learning machine learning and deep learning.
@@ -51,5 +51,5 @@ I'm a Python backend developer and Computer Science undergraduate from Lahore, c
 </p>
 
 <p align="center">
-  <img src="assets/footer.svg" alt="Thanks for stopping by. Let's build something useful together." width="100%">
+  <img src="assets/footer.svg" alt="Let's build something useful together." width="100%">
 </p>
