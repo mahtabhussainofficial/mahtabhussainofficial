@@ -29,7 +29,7 @@ I enjoy turning practical problems into useful software, from backend applicatio
 | Open to | Entry-level Python backend and AI/ML roles, internships and remote opportunities |
 
 <p align="center">
-  <img src="assets/about.svg" alt="A Python code-themed introduction to Mehtab Hussain, Python backend developer and AI/ML intern at AbramSoft in Lahore" width="100%">
+  <img src="assets/about.svg" alt="A Python code-themed introduction to Mehtab Hussain, Python backend developer and AI/ML intern at AbramSoft (Pvt) Ltd in Lahore" width="100%">
 </p>
 
 ## Skills
@@ -48,12 +48,12 @@ I enjoy turning practical problems into useful software, from backend applicatio
 
 <p align="center">
   <a href="https://github.com/mahtabhussainofficial/business-expense-tracker"><img src="assets/project-1.svg" alt="Business Expense Tracker, a Flask finance app with company data separation, Admin and Staff roles, and email alerts" width="32%"></a>
-  <a href="https://github.com/mahtabhussainofficial?tab=repositories"><img src="assets/project-2.svg" alt="Real Estate Data Analysis of 500 Pakistan property records using Pandas, NumPy and Jupyter" width="32%"></a>
+  <a href="https://github.com/mahtabhussainofficial/Real-Estate-Analysis"><img src="assets/project-2.svg" alt="Real Estate Data Analysis of 500 Pakistan property records using Pandas, NumPy and Jupyter" width="32%"></a>
   <a href="https://github.com/mahtabhussainofficial/smart-file-organizer"><img src="assets/project-3.svg" alt="Smart File Organizer, a Python automation tool that sorts files and resolves name collisions without losing data" width="32%"></a>
 </p>
 
 - [Business Expense Tracker](https://github.com/mahtabhussainofficial/business-expense-tracker) — a Flask finance platform with separate company data, Admin and Staff roles, and email alerts.
-- [Real Estate Data Analysis](https://github.com/mahtabhussainofficial?tab=repositories) — analysis of 500 Pakistan property records, including cleaning, price per marla and property age.
+- [Real Estate Data Analysis](https://github.com/mahtabhussainofficial/Real-Estate-Analysis) — analysis of 500 Pakistan property records, including cleaning, price per marla and property age.
 - [Smart File Organizer](https://github.com/mahtabhussainofficial/smart-file-organizer) — Python automation that sorts files into categories and resolves name collisions without losing data.
 
 ## Experience and learning
@@ -78,5 +78,5 @@ I enjoy turning practical problems into useful software, from backend applicatio
 For Python backend, AI/ML internship or entry-level opportunities, reach me by [email](mailto:mahtabhussainofficial@gmail.com), connect on [LinkedIn](https://linkedin.com/in/mehtab--hussain), or visit my [portfolio](https://mahtabhussain.netlify.app/).
 
 <p align="center">
-  <img src="assets/footer.svg" alt="Thanks for visiting Mehtab Hussain's GitHub profile. Let's build something useful together." width="100%">
+  <img src="assets/footer.svg" alt="Let's build something useful together." width="100%">
 </p>
