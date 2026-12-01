@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="210" viewBox="0 0 380 210" role="img" aria-labelledby="title desc">
+<title id="title">Smart File Organizer</title>
+<desc id="desc">Python utility that sorts files into categories and records the operations in an activity log.</desc>
+<style>
+.sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+@media (prefers-reduced-motion: reduce){.motion{display:none}}
+</style>
+<defs>
+  <radialGradient id="glow"><stop stop-color="#FBBF24" stop-opacity=".3"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></radialGradient>
+  <linearGradient id="shine"><stop stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".08"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+  <clipPath id="clip"><rect x="2" y="2" width="376" height="206" rx="16"/></clipPath>
+</defs>
+<rect x="2" y="2" width="376" height="206" rx="16" fill="#0A1230" stroke="#FBBF24" stroke-opacity=".5" stroke-width="2"/>
+<g clip-path="url(#clip)"><circle cx="338" cy="42" r="100" fill="url(#glow)"/></g>
+<rect class="motion" x="2" y="2" width="376" height="206" rx="16" fill="none" stroke="#FBBF24" stroke-width="2.5" pathLength="1000" stroke-dasharray="110 890"><animate attributeName="stroke-dashoffset" from="0" to="-1000" dur="6s" begin="3.6s" repeatCount="indefinite"/></rect>
+<g class="motion" clip-path="url(#clip)"><rect x="-140" y="0" width="90" height="210" fill="url(#shine)" transform="skewX(-18)"><animate attributeName="x" values="-140;-140;480" keyTimes="0;.35;1" dur="6s" begin="3.6s" repeatCount="indefinite"/></rect></g>
+<text class="sans" x="24" y="42" font-size="13" font-weight="700" fill="#FBBF24">Python automation</text>
+<text class="sans" x="24" y="76" font-size="21" font-weight="700" fill="#F1F5F9">Smart File Organizer</text>
+<text class="sans" x="24" y="105" font-size="14" fill="#CBD5E1">Sorts files into extension-based categories</text>
+<text class="sans" x="24" y="127" font-size="14" fill="#CBD5E1">Renames conflicts instead of overwriting files</text>
+<text class="sans" x="24" y="149" font-size="14" fill="#CBD5E1">Logs file moves and errors for review</text>
+<rect x="24" y="171" width="70" height="24" rx="12" fill="#FBBF24" fill-opacity=".14" stroke="#FBBF24" stroke-opacity=".5"/>
+<text class="sans" x="35" y="188" font-size="12" fill="#E2E8F0">Python</text>
+<rect x="102" y="171" width="72" height="24" rx="12" fill="#FBBF24" fill-opacity=".14" stroke="#FBBF24" stroke-opacity=".5"/>
+<text class="sans" x="113" y="188" font-size="12" fill="#E2E8F0">pathlib</text>
+<rect x="182" y="171" width="70" height="24" rx="12" fill="#FBBF24" fill-opacity=".14" stroke="#FBBF24" stroke-opacity=".5"/>
+<text class="sans" x="193" y="188" font-size="12" fill="#E2E8F0">shutil</text>
+<rect x="260" y="171" width="74" height="24" rx="12" fill="#FBBF24" fill-opacity=".14" stroke="#FBBF24" stroke-opacity=".5"/>
+<text class="sans" x="271" y="188" font-size="12" fill="#E2E8F0">logging</text>
+</svg>

@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://mahtabhussain.netlify.app/"><img src="assets/hero.svg" alt="Mehtab Hussain, Python backend developer and AI/ML intern in Lahore, Pakistan" width="100%"></a>
+  <a href="https://mahtabhussain.netlify.app/"><img src="assets/hero.svg" alt="Mehtab Hussain, BSCS undergraduate, Python backend developer and AI/ML intern in Lahore, Pakistan" width="100%"></a>
 </p>
 
 <h1 align="center">Mehtab Hussain</h1>
-<p align="center">Python Backend Developer · AI/ML Intern · Computer Science Undergraduate</p>
+<p align="center">BSCS Undergraduate · Python Backend Developer · AI/ML Intern</p>
 
 <p align="center">
   <a href="https://mahtabhussain.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0B1635?style=for-the-badge&logo=googlechrome&logoColor=38BDF8"></a>
@@ -17,66 +17,61 @@
 
 ## About
 
-I'm a Python backend developer and Computer Science undergraduate based in Lahore, Pakistan. I currently work as an **AI/ML intern at AbramSoft**, building with Python, Flask and FastAPI while developing my skills in machine learning and deep learning.
+I'm a BSCS undergraduate who builds Python backend systems with FastAPI, Flask and PostgreSQL. Currently an AI/ML intern at AbramSoft, I'm learning how data and machine learning can support the backends I build.
 
-I enjoy turning practical problems into useful software, from backend applications and data analysis to Python automation.
-
-| Quick profile | Details |
-| --- | --- |
-| Current role | AI/ML Intern at AbramSoft |
-| Focus | Python backend development, Flask, FastAPI, data analysis and applied machine learning |
-| Location | Lahore, Pakistan |
-| Open to | Entry-level Python backend and AI/ML roles, internships and remote opportunities |
+**Open to:** junior Python backend and AI/ML roles, internships, and remote work.
 
 <p align="center">
-  <img src="assets/about.svg" alt="A Python code-themed introduction to Mehtab Hussain, Python backend developer and AI/ML intern at AbramSoft (Pvt) Ltd in Lahore" width="100%">
+  <img src="assets/about.svg" alt="Python code introduction to Mehtab Hussain, a BSCS undergraduate, Python backend developer and AI/ML intern at AbramSoft in Lahore" width="100%">
 </p>
 
-## Skills
-
-- **Backend:** Python, Flask, FastAPI, SQLite, PostgreSQL
-- **Data:** Pandas, NumPy, Jupyter
-- **Web:** HTML5, CSS3, Bootstrap, Tailwind CSS
-- **Tools:** Git, GitHub, VS Code
-- **Currently learning:** Machine learning, deep learning, neural networks, scikit-learn, PyTorch, TensorFlow, NLP and computer vision
+## Tech stack
 
 <p align="center">
-  <img src="assets/skills.svg" alt="Mehtab's tools: Python, Flask, FastAPI, SQLite, PostgreSQL, HTML, CSS, Bootstrap, Tailwind CSS, Pandas, NumPy, Jupyter, Git, GitHub and VS Code; currently learning machine learning, deep learning, neural networks, scikit-learn, PyTorch, TensorFlow, NLP and computer vision" width="100%">
+  <img src="assets/skills.svg" alt="Skills in use: Python, SQL, basic JavaScript, FastAPI, Flask, Pydantic, JWT and OAuth2, PostgreSQL, SQLite, SQLAlchemy, Alembic, HTML5, CSS3, Tailwind CSS, Jinja2, Docker, Microsoft Azure, Git, GitHub, Pytest, Postman, NumPy, Pandas, Matplotlib and Chart.js. Learning: Scikit-learn and machine learning fundamentals." width="100%">
 </p>
 
-## Featured projects
+## Journey
 
 <p align="center">
-  <a href="https://github.com/mahtabhussainofficial/business-expense-tracker"><img src="assets/project-1.svg" alt="Business Expense Tracker, a Flask finance app with company data separation, Admin and Staff roles, and email alerts" width="32%"></a>
-  <a href="https://github.com/mahtabhussainofficial/Real-Estate-Analysis"><img src="assets/project-2.svg" alt="Real Estate Data Analysis of 500 Pakistan property records using Pandas, NumPy and Jupyter" width="32%"></a>
-  <a href="https://github.com/mahtabhussainofficial/smart-file-organizer"><img src="assets/project-3.svg" alt="Smart File Organizer, a Python automation tool that sorts files and resolves name collisions without losing data" width="32%"></a>
+  <img src="assets/journey.svg" alt="Mehtab Hussain's education, work experience, projects and 2026 certificates, followed by a next step in machine learning" width="100%">
 </p>
 
-- [Business Expense Tracker](https://github.com/mahtabhussainofficial/business-expense-tracker) — a Flask finance platform with separate company data, Admin and Staff roles, and email alerts.
-- [Real Estate Data Analysis](https://github.com/mahtabhussainofficial/Real-Estate-Analysis) — analysis of 500 Pakistan property records, including cleaning, price per marla and property age.
-- [Smart File Organizer](https://github.com/mahtabhussainofficial/smart-file-organizer) — Python automation that sorts files into categories and resolves name collisions without losing data.
+## Projects
 
-## Experience and learning
+<table>
+  <tr>
+    <td align="center" width="33.33%">
+      <a href="https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform"><img src="assets/project-1.svg" alt="Gupshup, a full-stack FastAPI social platform with JWT authentication, PostgreSQL, Docker, Pytest and an Azure deployment" width="100%"></a><br>
+      <a href="https://gupshup.blacktree-a2b26761.centralindia.azurecontainerapps.io/">Live demo</a>
+    </td>
+    <td align="center" width="33.33%">
+      <a href="https://github.com/mahtabhussainofficial/business-expense-tracker"><img src="assets/project-2.svg" alt="Business Expense Tracker, a multi-tenant Flask app with Admin and Staff access, Chart.js dashboards and SMTP alerts" width="100%"></a>
+    </td>
+    <td align="center" width="33.33%">
+      <a href="https://github.com/mahtabhussainofficial/Real-Estate-Analysis"><img src="assets/project-3.svg" alt="Real Estate Data Analysis of 500 synthetic Pakistan property listings using Pandas, NumPy, Matplotlib and Jupyter" width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center">
+      <a href="https://github.com/mahtabhussainofficial/smart-file-organizer"><img src="assets/project-4.svg" alt="Smart File Organizer, a Python utility that sorts files into categories and records activity" width="32%"></a>
+    </td>
+  </tr>
+</table>
+
+## Activity
 
 <p align="center">
-  <img src="assets/journey.svg" alt="Mehtab Hussain's journey from intermediate computer science studies in 2025 to an AI/ML internship at AbramSoft in October 2026" width="100%">
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D visualization of Mehtab's GitHub contribution activity" width="100%">
 </p>
-
 <p align="center">
-  <img alt="Responsive Web Design certificate from freeCodeCamp" src="https://img.shields.io/badge/freeCodeCamp-Responsive%20Web%20Design-0B1635?style=for-the-badge&logo=freecodecamp&logoColor=38BDF8">
-  <img alt="Introduction to Data Science certificate from Cisco Networking Academy" src="https://img.shields.io/badge/Cisco%20Networking%20Academy-Introduction%20to%20Data%20Science-0B1635?style=for-the-badge&logo=cisco&logoColor=38BDF8">
-</p>
-
-## GitHub contributions
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mahtabhussainofficial/mahtabhussainofficial/output/github-snake-dark.svg" alt="Animated snake following my GitHub contribution activity" width="100%">
+  <img src="https://raw.githubusercontent.com/mahtabhussainofficial/mahtabhussainofficial/output/github-snake-dark.svg" alt="Animated snake following Mehtab's GitHub contribution activity" width="100%">
 </p>
 
 ## Contact
 
-For Python backend, AI/ML internship or entry-level opportunities, reach me by [email](mailto:mahtabhussainofficial@gmail.com), connect on [LinkedIn](https://linkedin.com/in/mehtab--hussain), or visit my [portfolio](https://mahtabhussain.netlify.app/).
+For junior Python backend or AI/ML opportunities, reach me by [email](mailto:mahtabhussainofficial@gmail.com), connect on [LinkedIn](https://linkedin.com/in/mehtab--hussain), or visit my [portfolio](https://mahtabhussain.netlify.app/).
 
 <p align="center">
-  <img src="assets/footer.svg" alt="Let's build something useful together." width="100%">
+  <img src="assets/footer.svg" alt="Thanks for stopping by. Let's build something useful together." width="100%">
 </p>
