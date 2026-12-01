@@ -1,46 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
-<title id="title">Tech stack and current learning</title>
-<desc id="desc">Two scrolling skill rows list technologies used in projects and machine learning topics currently being learned.</desc>
-<style>
-.sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
-.label{font-size:16px;font-weight:700;fill:#E2E8F0}
-.skills{font-size:16px;font-weight:600;fill:#CBD5E1}
-.static{display:none}
-@media (prefers-reduced-motion: reduce){.moving{display:none}.static{display:inline}}
-</style>
-<defs>
-  <clipPath id="useclip"><rect x="286" y="105" width="870" height="84" rx="14"/></clipPath>
-  <clipPath id="learnclip"><rect x="286" y="230" width="870" height="84" rx="14"/></clipPath>
-  <linearGradient id="edge"><stop stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
-</defs>
-<rect width="1200" height="400" rx="20" fill="#050816"/>
-<rect x="18" y="18" width="1164" height="364" rx="18" fill="#0A1230" stroke="#1E3A8A" stroke-width="1.5"/>
-<text class="sans" x="48" y="65" font-size="22" font-weight="700" fill="#F1F5F9">Technology, tested in projects</text>
-<text class="sans label" x="48" y="151">Using in my projects</text>
-<rect x="276" y="105" width="890" height="84" rx="14" fill="#07102B" stroke="#1E3A8A"/>
-<rect x="276" y="230" width="890" height="84" rx="14" fill="#07102B" stroke="#1E3A8A"/>
-<text class="sans label" x="48" y="276">Learning now</text>
-<path d="M48 91H1152" stroke="url(#edge)" stroke-width="2" opacity=".75"/>
-<g class="moving" clip-path="url(#useclip)">
-  <g>
-    <text class="sans skills" x="300" y="153" textLength="2050" lengthAdjust="spacingAndGlyphs">Python  ·  SQL  ·  JavaScript (Basic)  ·  FastAPI  ·  Flask  ·  Pydantic  ·  JWT / OAuth2  ·  PostgreSQL  ·  SQLite  ·  SQLAlchemy  ·  Alembic  ·  HTML5  ·  CSS3  ·  Tailwind CSS  ·  Jinja2  ·  Docker  ·  Microsoft Azure  ·  Git  ·  GitHub  ·  Pytest  ·  Postman  ·  NumPy  ·  Pandas  ·  Matplotlib  ·  Chart.js</text>
-    <text class="sans skills" x="2370" y="153" textLength="2050" lengthAdjust="spacingAndGlyphs">Python  ·  SQL  ·  JavaScript (Basic)  ·  FastAPI  ·  Flask  ·  Pydantic  ·  JWT / OAuth2  ·  PostgreSQL  ·  SQLite  ·  SQLAlchemy  ·  Alembic  ·  HTML5  ·  CSS3  ·  Tailwind CSS  ·  Jinja2  ·  Docker  ·  Microsoft Azure  ·  Git  ·  GitHub  ·  Pytest  ·  Postman  ·  NumPy  ·  Pandas  ·  Matplotlib  ·  Chart.js</text>
-    <animateTransform attributeName="transform" type="translate" from="0 0" to="-2070 0" dur="46s" repeatCount="indefinite"/>
-  </g>
-</g>
-<g class="moving" clip-path="url(#learnclip)">
-  <g>
-    <text class="sans skills" x="300" y="278" textLength="620" lengthAdjust="spacingAndGlyphs">Scikit-learn  ·  Machine Learning fundamentals</text>
-    <text class="sans skills" x="940" y="278" textLength="620" lengthAdjust="spacingAndGlyphs">Scikit-learn  ·  Machine Learning fundamentals</text>
-    <animateTransform attributeName="transform" type="translate" from="0 0" to="-640 0" dur="22s" repeatCount="indefinite"/>
-  </g>
-</g>
-<g class="sans skills static">
-  <text x="300" y="128">Python · SQL · JavaScript (Basic) · FastAPI · Flask · Pydantic · JWT / OAuth2</text>
-  <text x="300" y="153">PostgreSQL · SQLite · SQLAlchemy · Alembic · HTML5 · CSS3 · Tailwind CSS · Jinja2</text>
-  <text x="300" y="178">Docker · Microsoft Azure · Git · GitHub · Pytest · Postman · NumPy · Pandas · Matplotlib · Chart.js</text>
-  <text x="300" y="278">Scikit-learn · Machine Learning fundamentals</text>
-</g>
-<rect x="276" y="105" width="890" height="84" rx="14" fill="none" stroke="#1E3A8A"/>
-<rect x="276" y="230" width="890" height="84" rx="14" fill="none" stroke="#1E3A8A"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Technology stack</title>
+  <desc id="desc">A restrained, animated ticker of technologies in use and topics currently being learned.</desc>
+  <style>
+    .bg{fill:#0B1120}.panel{fill:#111827;stroke:#263244;stroke-width:1.5}
+    .white{fill:#F3F4F6}.muted{fill:#A7B3C2}.blue{fill:#38BDF8}
+    .sans{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,Monaco,monospace}
+    .ticker{display:inline}.static{display:none}
+    @media (prefers-reduced-motion: reduce){.ticker{display:none}.static{display:inline}}
+  </style>
+  <rect class="bg" width="1200" height="360"/>
+  <text class="white sans" x="44" y="54" font-size="22" font-weight="700">Tools &amp; technologies</text>
+  <text class="muted sans" x="44" y="79" font-size="13">A practical stack, built through projects and ongoing learning.</text>
+  <rect class="panel" x="34" y="102" width="1132" height="98" rx="10"/>
+  <text class="blue mono" x="56" y="132" font-size="12" letter-spacing="1">CORE STACK</text>
+  <line x1="56" y1="148" x2="1144" y2="148" stroke="#263244"/>
+  <svg x="56" y="157" width="1088" height="28" viewBox="0 0 1088 28">
+    <g class="ticker">
+      <text class="white mono" x="0" y="20" font-size="15" textLength="1500" lengthAdjust="spacingAndGlyphs">Python · SQL · FastAPI · Flask · Pydantic · PostgreSQL · SQLite · SQLAlchemy · Alembic · JWT / OAuth2 · Docker · Microsoft Azure · Git / GitHub · Pytest · Postman</text>
+      <text class="white mono" x="1550" y="20" font-size="15" textLength="1500" lengthAdjust="spacingAndGlyphs">Python · SQL · FastAPI · Flask · Pydantic · PostgreSQL · SQLite · SQLAlchemy · Alembic · JWT / OAuth2 · Docker · Microsoft Azure · Git / GitHub · Pytest · Postman</text>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1550 0" dur="32s" repeatCount="indefinite"/>
+    </g>
+    <g class="static">
+      <text class="white mono" x="0" y="20" font-size="14">Python · SQL · FastAPI · Flask · PostgreSQL · SQLAlchemy · Docker · Azure · Pytest · Pandas · NumPy</text>
+    </g>
+  </svg>
+  <rect class="panel" x="34" y="216" width="1132" height="98" rx="10"/>
+  <text class="blue mono" x="56" y="246" font-size="12" letter-spacing="1">ALSO USED / LEARNING</text>
+  <line x1="56" y1="262" x2="1144" y2="262" stroke="#263244"/>
+  <svg x="56" y="271" width="1088" height="28" viewBox="0 0 1088 28">
+    <g class="ticker">
+      <text class="muted mono" x="0" y="20" font-size="15" textLength="1300" lengthAdjust="spacingAndGlyphs">HTML5 · CSS3 · Tailwind CSS · Jinja2 · JavaScript (basic) · NumPy · Pandas · Matplotlib · Chart.js · Scikit-learn · Machine Learning fundamentals</text>
+      <text class="muted mono" x="1350" y="20" font-size="15" textLength="1300" lengthAdjust="spacingAndGlyphs">HTML5 · CSS3 · Tailwind CSS · Jinja2 · JavaScript (basic) · NumPy · Pandas · Matplotlib · Chart.js · Scikit-learn · Machine Learning fundamentals</text>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1350 0" dur="27s" repeatCount="indefinite"/>
+    </g>
+    <g class="static">
+      <text class="white mono" x="0" y="20" font-size="14">HTML · CSS · Jinja2 · NumPy · Pandas · Matplotlib · Scikit-learn · Machine Learning</text>
+    </g>
+  </svg>
 </svg>

@@ -6,13 +6,13 @@
 <p align="center">BSCS Undergraduate · Python Backend Developer · AI/ML Intern</p>
 
 <p align="center">
-  <a href="https://mahtabhussain.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0B1635?style=for-the-badge&logo=googlechrome&logoColor=38BDF8"></a>
-  <a href="https://linkedin.com/in/mehtab--hussain"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B1635?style=for-the-badge&logo=linkedin&logoColor=38BDF8"></a>
-  <a href="mailto:mahtabhussainofficial@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0B1635?style=for-the-badge&logo=gmail&logoColor=38BDF8"></a>
-  <a href="https://github.com/mahtabhussainofficial"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-0B1635?style=for-the-badge&logo=github&logoColor=38BDF8"></a>
+  <a href="https://mahtabhussain.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&logo=googlechrome&logoColor=38BDF8"></a>
+  <a href="https://linkedin.com/in/mehtab--hussain"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8"></a>
+  <a href="mailto:mahtabhussainofficial@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=38BDF8"></a>
+  <a href="https://github.com/mahtabhussainofficial"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8"></a>
 </p>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mahtabhussainofficial&label=Profile%20views&color=0B1635&style=flat" alt="Profile visitor count">
+  <img src="https://komarev.com/ghpvc/?username=mahtabhussainofficial&label=Profile%20views&color=0B1120&style=flat" alt="Profile visitor count">
 </p>
 
 ## About
@@ -34,7 +34,7 @@ I'm a BSCS undergraduate who builds Python backend systems with FastAPI, Flask a
 ## Journey
 
 <p align="center">
-  <img src="assets/journey.svg" alt="Mehtab Hussain's education, work experience, projects and 2026 certificates, followed by a next step in machine learning" width="100%">
+  <img src="assets/journey.svg" alt="Mehtab Hussain's education, additional work experience, AbramSoft internship, 2026 projects and certificates, and machine learning focus" width="100%">
 </p>
 
 ## Projects
@@ -62,7 +62,7 @@ I'm a BSCS undergraduate who builds Python backend systems with FastAPI, Flask a
 ## Activity
 
 <p align="center">
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D visualization of Mehtab's GitHub contribution activity" width="100%">
+  <img src="profile-3d-contrib/profile-night-green.svg" alt="3D visualization of Mehtab's GitHub contribution activity" width="100%">
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/mahtabhussainofficial/mahtabhussainofficial/output/github-snake-dark.svg" alt="Animated snake following Mehtab's GitHub contribution activity" width="100%">

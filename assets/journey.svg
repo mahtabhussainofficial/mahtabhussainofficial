@@ -1,80 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
-<title id="title">Mehtab Hussain's journey</title>
-<desc id="desc">Six milestones from 2024 through the next learning goal, including education, roles, projects and 2026 certificates. BSCS study is shown along the bottom.</desc>
-<style>
-.sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
-.date{font-size:12px;font-weight:700}
-.heading{font-size:14px;font-weight:700;fill:#F1F5F9}
-.detail{font-size:11px;fill:#CBD5E1}
-.card{fill:#0A1230;stroke-width:1.2}
-@media (prefers-reduced-motion: reduce){.motion{display:none}}
-</style>
-<defs>
-  <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="100" x2="1100"><stop stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
-  <linearGradient id="bscs" x1="0" x2="1"><stop stop-color="#1D4ED8"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
-</defs>
-<rect width="1200" height="500" rx="20" fill="#050816"/>
-<line x1="105" y1="238" x2="1095" y2="238" stroke="#12204D" stroke-width="5" stroke-linecap="round"/>
-<line class="motion" x1="105" y1="238" x2="1095" y2="238" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-dasharray="990" stroke-dashoffset="990"><animate attributeName="stroke-dashoffset" from="990" to="0" begin=".2s" dur="2.2s" fill="freeze"/></line>
-
-<g>
-  <rect class="card" x="10" y="54" width="190" height="160" rx="12" stroke="#64748B"/>
-  <text class="sans date" x="24" y="79" fill="#94A3B8">2024–2026</text>
-  <text class="sans heading" x="24" y="106">Intermediate in CS</text>
-  <text class="sans detail" x="24" y="130">Govt. Graduate College</text>
-  <text class="sans detail" x="24" y="148">of Science, Lahore</text>
-  <line x1="105" y1="214" x2="105" y2="228" stroke="#64748B" stroke-dasharray="3 3"/>
-  <circle cx="105" cy="238" r="8" fill="#050816" stroke="#64748B" stroke-width="3"/>
-</g>
-<g>
-  <rect class="card" x="208" y="262" width="190" height="160" rx="12" stroke="#38BDF8"/>
-  <text class="sans date" x="222" y="287" fill="#38BDF8">May–Aug 2026</text>
-  <text class="sans heading" x="222" y="314">Customer Service Rep</text>
-  <text class="sans detail" x="222" y="338">The Lead Matrix</text>
-  <text class="sans detail" x="222" y="356">Lahore</text>
-  <line x1="303" y1="246" x2="303" y2="262" stroke="#38BDF8" stroke-dasharray="3 3"/>
-  <circle cx="303" cy="238" r="8" fill="#050816" stroke="#38BDF8" stroke-width="3"/>
-</g>
-<g>
-  <rect class="card" x="406" y="54" width="190" height="160" rx="12" stroke="#34D399"/>
-  <text class="sans date" x="420" y="79" fill="#34D399">Aug–Oct 2026</text>
-  <text class="sans heading" x="420" y="106">Social Media Manager</text>
-  <text class="sans detail" x="420" y="130">A-TEK · Remote</text>
-  <text class="sans detail" x="420" y="148">Freelance</text>
-  <line x1="501" y1="214" x2="501" y2="228" stroke="#34D399" stroke-dasharray="3 3"/>
-  <circle cx="501" cy="238" r="8" fill="#050816" stroke="#34D399" stroke-width="3"/>
-</g>
-<g>
-  <rect class="card" x="604" y="262" width="190" height="160" rx="12" stroke="#FBBF24"/>
-  <text class="sans date" x="618" y="287" fill="#FBBF24">Sep–Oct 2026</text>
-  <text class="sans heading" x="618" y="314">Projects</text>
-  <text class="sans detail" x="618" y="338">Expense Tracker · Sep</text>
-  <text class="sans detail" x="618" y="356">Real Estate Analysis · Oct</text>
-  <line x1="699" y1="246" x2="699" y2="262" stroke="#FBBF24" stroke-dasharray="3 3"/>
-  <circle cx="699" cy="238" r="8" fill="#050816" stroke="#FBBF24" stroke-width="3"/>
-</g>
-<g>
-  <rect class="card" x="802" y="254" width="190" height="182" rx="12" stroke="#38BDF8"/>
-  <text class="sans date" x="816" y="279" fill="#38BDF8">Oct–Nov 2026</text>
-  <text class="sans heading" x="816" y="302">AI/ML Intern</text>
-  <text class="sans detail" x="816" y="320">AbramSoft · October</text>
-  <text class="sans detail" x="816" y="337">Gupshup · November</text>
-  <text class="sans detail" x="816" y="354">Certificates · 2026</text>
-  <text class="sans detail" x="816" y="371">Responsive Web Design</text>
-  <text class="sans detail" x="816" y="388">freeCodeCamp</text>
-  <text class="sans detail" x="816" y="405">Introduction to Data Science</text>
-  <text class="sans detail" x="816" y="422">Cisco Networking Academy</text>
-  <line x1="897" y1="246" x2="897" y2="254" stroke="#38BDF8" stroke-dasharray="3 3"/>
-  <circle cx="897" cy="238" r="8" fill="#050816" stroke="#38BDF8" stroke-width="3"/>
-</g>
-<g>
-  <rect class="card" x="1000" y="54" width="190" height="160" rx="12" stroke="#A78BFA" stroke-dasharray="5 4"/>
-  <text class="sans date" x="1014" y="79" fill="#A78BFA">Next</text>
-  <text class="sans heading" x="1014" y="106">Machine Learning</text>
-  <text class="sans detail" x="1014" y="130">Scikit-learn</text>
-  <line x1="1095" y1="214" x2="1095" y2="228" stroke="#A78BFA" stroke-dasharray="3 3"/>
-  <circle cx="1095" cy="238" r="8" fill="#050816" stroke="#A78BFA" stroke-width="3"/>
-</g>
-<rect x="300" y="466" width="600" height="28" rx="14" fill="url(#bscs)" fill-opacity=".72"/>
-<text class="sans" x="600" y="485" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">BSCS · Virtual University of Pakistan · 2026–present</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Mehtab Hussain's education and engineering journey</title>
+  <desc id="desc">A six-step timeline covering education, work experience, software projects, certificates, and a focus on machine learning fundamentals.</desc>
+  <style>
+    .bg{fill:#0B1120}.row{fill:#111827;stroke:#263244;stroke-width:1}.white{fill:#F3F4F6}
+    .muted{fill:#A7B3C2}.blue{fill:#38BDF8}.green{fill:#4ADE80}
+    .sans{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,Monaco,monospace}
+    .motion{display:inline}@media (prefers-reduced-motion: reduce){.motion{display:none}}
+  </style>
+  <rect class="bg" width="1200" height="650"/>
+  <text class="white sans" x="48" y="49" font-size="22" font-weight="700">Journey</text>
+  <text class="muted sans" x="48" y="73" font-size="13">Education, experience and work that shaped my backend engineering path.</text>
+  <line x1="70" y1="105" x2="70" y2="512" stroke="#263244" stroke-width="2"/>
+  <line class="motion" x1="70" y1="105" x2="70" y2="512" stroke="#38BDF8" stroke-width="2" stroke-dasharray="407" stroke-dashoffset="407">
+    <animate attributeName="stroke-dashoffset" from="407" to="0" dur="1.8s" fill="freeze"/>
+  </line>
+  <g>
+    <circle cx="70" cy="122" r="7" fill="#38BDF8"/>
+    <rect class="row" x="96" y="94" width="1056" height="58" rx="8"/>
+    <text class="blue mono" x="116" y="119" font-size="12">2024–2026</text>
+    <text class="white sans" x="270" y="117" font-size="15" font-weight="700">Intermediate in Computer Science</text>
+    <text class="muted sans" x="270" y="137" font-size="12">Govt. Graduate College of Science · Lahore</text>
+  </g>
+  <g>
+    <circle cx="70" cy="190" r="7" fill="#38BDF8"/>
+    <rect class="row" x="96" y="162" width="1056" height="58" rx="8"/>
+    <text class="blue mono" x="116" y="187" font-size="12">2026–PRESENT</text>
+    <text class="white sans" x="270" y="185" font-size="15" font-weight="700">BS Computer Science</text>
+    <text class="muted sans" x="270" y="205" font-size="12">Virtual University of Pakistan · Lahore</text>
+  </g>
+  <g>
+    <circle cx="70" cy="258" r="7" fill="#38BDF8"/>
+    <rect class="row" x="96" y="230" width="1056" height="58" rx="8"/>
+    <text class="blue mono" x="116" y="255" font-size="12">MAY–OCT 2026</text>
+    <text class="white sans" x="270" y="253" font-size="15" font-weight="700">Additional professional experience</text>
+    <text class="muted sans" x="270" y="273" font-size="12">Customer service at The Lead Matrix · freelance social media at A-TEK</text>
+  </g>
+  <g>
+    <circle cx="70" cy="326" r="7" fill="#38BDF8"/>
+    <rect class="row" x="96" y="298" width="1056" height="58" rx="8"/>
+    <text class="blue mono" x="116" y="323" font-size="12">OCT 2026–PRESENT</text>
+    <text class="white sans" x="270" y="321" font-size="15" font-weight="700">AI/ML Intern · AbramSoft</text>
+    <text class="muted sans" x="270" y="341" font-size="12">Building Python and FastAPI REST APIs for future model integrations</text>
+  </g>
+  <g>
+    <circle cx="70" cy="394" r="7" fill="#38BDF8"/>
+    <rect class="row" x="96" y="366" width="1056" height="58" rx="8"/>
+    <text class="blue mono" x="116" y="391" font-size="12">SEP–NOV 2026</text>
+    <text class="white sans" x="270" y="389" font-size="15" font-weight="700">Built and shipped Python projects</text>
+    <text class="muted sans" x="270" y="409" font-size="12">Expense Tracker · Real Estate Analysis · Gupshup (45 tests, Azure deployment)</text>
+  </g>
+  <g>
+    <circle cx="70" cy="462" r="7" fill="#38BDF8"/>
+    <rect class="row" x="96" y="434" width="1056" height="58" rx="8"/>
+    <text class="blue mono" x="116" y="459" font-size="12">2026</text>
+    <text class="white sans" x="270" y="457" font-size="15" font-weight="700">Certificates</text>
+    <text class="muted sans" x="270" y="477" font-size="12">Responsive Web Design · FreeCodeCamp · Introduction to Data Science · Cisco Networking Academy</text>
+  </g>
+  <rect x="96" y="524" width="1056" height="76" rx="8" fill="#111827" stroke="#263244"/>
+  <rect x="96" y="524" width="4" height="76" rx="2" fill="#38BDF8"/>
+  <text class="blue mono" x="118" y="552" font-size="12" letter-spacing="1">NEXT</text>
+  <text class="white sans" x="270" y="552" font-size="15" font-weight="700">Machine Learning fundamentals</text>
+  <text class="muted sans" x="270" y="576" font-size="12">Currently learning Scikit-learn and how ML can support backend systems.</text>
 </svg>
