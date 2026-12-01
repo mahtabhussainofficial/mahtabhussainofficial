@@ -1,54 +1,85 @@
 # Mehtab Hussain
 
-**Python Developer | Full-Stack Web Applications**
+**Python Full-Stack Developer | FastAPI · Flask · PostgreSQL · JavaScript**
 
 [Portfolio](https://mahtabhussain.netlify.app/) · [LinkedIn](https://linkedin.com/in/mehtab--hussain) · [Email](mailto:mahtabhussainofficial@gmail.com) · [GitHub](https://github.com/mahtabhussainofficial)
 
-I'm a BSCS undergraduate who builds web applications end to end with Python. My projects cover APIs and data models as well as server-rendered pages, browser-side JavaScript, testing, and deployment. I'm currently an AI/ML intern at AbramSoft, contributing to Python and FastAPI REST APIs.
+I'm a BSCS undergraduate and Python full-stack developer based in Lahore, Pakistan. I build database-backed web applications across the stack: server-rendered interfaces with Jinja2, HTML, and CSS; browser interactions with JavaScript; REST APIs with FastAPI or Flask; and persistence, testing, and deployment. I'm currently an AI/ML Intern at AbramSoft, contributing to Python and FastAPI APIs.
 
-**Looking for:** junior Python full-stack/web roles and internships.
+## Recruiter overview
 
-## Selected work
+- **Role focus:** Junior Python full-stack developer, Python backend developer, and software engineering internships.
+- **Location:** Lahore, Pakistan; open to remote opportunities.
+- **Project strengths:** End-to-end web features, REST API design, authentication and permissions, relational databases, automated testing, Docker, and Azure deployment.
+
+## What I build
+
+I build practical Python web applications that connect a user-facing interface to a well-defined API and relational data model. My project work includes shared web/API business logic, account and role-based access, data validation, CRUD workflows, dashboards, automated tests, and deployment. My main full-stack examples are Gupshup and the Business Expense Tracker below.
+
+## Featured full-stack projects
 
 ### [Gupshup — full-stack social platform](https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform)
 
-[Live app](https://gupshup.blacktree-a2b26761.centralindia.azurecontainerapps.io/) · **FastAPI, PostgreSQL, SQLAlchemy, Jinja2, HTML/CSS, JavaScript, Docker, Azure**
+[Live app](https://gupshup.blacktree-a2b26761.centralindia.azurecontainerapps.io/) · **FastAPI, PostgreSQL, SQLAlchemy, Alembic, Pydantic, Jinja2, HTML/CSS, JavaScript, Docker, Azure**
 
-One FastAPI application serves both the browser UI and JSON API, keeping authentication, validation, and permissions in one place. The project includes 28 API and page routes.
+Gupshup is a social web application where one FastAPI codebase serves both server-rendered browser pages and a JSON API. Sharing the same authentication, validation, and authorization rules keeps behavior consistent between the web interface and API clients.
 
-- Built account and profile flows, published posts and drafts, likes, comments, search, sorting, and pagination.
-- Added JWT login, password recovery, validated profile-image uploads, and database migrations.
-- Deployed the Dockerized app to Azure; its 45-test suite runs against PostgreSQL.
+- **28 API and page routes** for registration, profiles, posts, drafts, likes, comments, search, sorting, and pagination.
+- **Authentication and account features:** JWT login, password changes and resets, and profile management.
+- **Media handling:** profile-image uploads are validated, resized, and stored under generated filenames.
+- **Engineering and delivery:** SQLAlchemy models, Alembic migrations, Docker Compose for local development, and Azure deployment.
+- **Testing:** 45 automated tests across five test files against PostgreSQL.
 
-### [Business Expense Tracker](https://github.com/mahtabhussainofficial/business-expense-tracker)
+### [Business Expense Tracker — multi-company web app](https://github.com/mahtabhussainofficial/business-expense-tracker)
 
-**Flask, SQLite, Jinja2, HTML/CSS, Chart.js**
+**Flask, Flask-SQLAlchemy, SQLite, Jinja2, HTML/CSS, Chart.js, SMTP**
 
-A multi-company expense web app with company-scoped records and Admin/Staff permissions. It includes category dashboards, CSV exports, and email sign-in alerts.
+This Flask application manages company income and expenses with records scoped to the current company. Its `Company`, `User`, and `Expense` data model supports:
+
+- Admin and Staff roles, with different permissions for managing team members and transactions.
+- Transaction entry, company-level data reset, and CSV report export.
+- Category-level expense charts and email alerts after sign-in.
+
+## Data analysis and Python tools
 
 ### [Real Estate Data Analysis](https://github.com/mahtabhussainofficial/Real-Estate-Analysis)
 
-**Python, Pandas, NumPy, Matplotlib, Jupyter**
+**Python, Pandas, NumPy, Matplotlib, Jupyter, ReportLab**
 
-An end-to-end analysis of 500 **synthetic** property listings: removed 5 duplicates, handled 113 missing values, and produced 12 charts, 10 summary tables, and a five-page report. The findings demonstrate the analysis workflow, not the real Pakistan property market.
+An end-to-end analysis of 500 **synthetic** Pakistan property listings across five cities. The notebook audits and cleans the data, engineers pricing features, compares market segments, and produces a cleaned dataset, 12 charts, 10 summary tables, and a five-page PDF report. In this generated dataset, property size has the strongest price correlation (`r = 0.81`); these results demonstrate the workflow and are not claims about the real market.
 
 ### [Smart File Organizer](https://github.com/mahtabhussainofficial/smart-file-organizer)
 
-A small Python utility that sorts files by extension and logs its activity.
+A lightweight Python utility that sorts files into folders by extension and records file operations in an activity log.
 
-## Technologies
+## Technical skills
 
-- **Backend:** Python, FastAPI, Flask, REST APIs, Pydantic
-- **Frontend:** HTML, CSS, Jinja2, JavaScript, Tailwind CSS, Chart.js
-- **Data:** PostgreSQL, SQLite, SQLAlchemy, Alembic, Pandas, NumPy, Matplotlib
+- **Languages:** Python, SQL, JavaScript (basic)
+- **Backend and APIs:** FastAPI, Flask, REST APIs, Pydantic, JWT, OAuth2
+- **Frontend:** HTML5, CSS3, Jinja2, Tailwind CSS, JavaScript, Chart.js
+- **Databases and ORM:** PostgreSQL, SQLite, SQLAlchemy, Alembic
 - **Testing and delivery:** Pytest, Postman, Docker, Microsoft Azure, Git, GitHub
-- **Learning:** Scikit-learn and machine learning fundamentals
+- **Data analysis:** Pandas, NumPy, Matplotlib, Jupyter
+- **Currently learning:** Scikit-learn and machine learning fundamentals
 
-## Experience and education
+## Experience
 
-- **AI/ML Intern — AbramSoft** · Oct 2026–Present — Building Python/FastAPI REST APIs for future model integrations.
-- **BS Computer Science — Virtual University of Pakistan** · 2026–Present
-- **Certificates:** Responsive Web Design (freeCodeCamp) · Introduction to Data Science (Cisco Networking Academy)
+**AI/ML Intern — AbramSoft** · Oct 2026–Present · Lahore, Pakistan
+
+- Collaborate with the engineering team to build and maintain Python/FastAPI REST APIs.
+- Contribute to the data infrastructure planned for future machine-learning integrations.
+- Gain experience with production workflows, version control, and system architecture.
+
+## Education and certifications
+
+- **Bachelor of Science in Computer Science** — Virtual University of Pakistan · 2026–Present
+- **Intermediate in Computer Science** — Govt. Graduate College of Science · 2024–2026
+- **Responsive Web Design** — freeCodeCamp · 2026
+- **Introduction to Data Science** — Cisco Networking Academy · 2026
+
+## Languages
+
+English · Urdu · Punjabi
 
 ## GitHub activity
 
