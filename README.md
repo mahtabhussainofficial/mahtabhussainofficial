@@ -1,77 +1,57 @@
-<p align="center">
-  <a href="https://mahtabhussain.netlify.app/"><img src="assets/hero.svg" alt="Mehtab Hussain, BSCS undergraduate, Python backend developer and AI/ML intern in Lahore, Pakistan" width="100%"></a>
-</p>
+# Mehtab Hussain
 
-<h1 align="center">Mehtab Hussain</h1>
-<p align="center">BSCS Undergraduate · Python Backend Developer · AI/ML Intern</p>
+**Python Developer | Full-Stack Web Applications**
 
-<p align="center">
-  <a href="https://mahtabhussain.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&logo=googlechrome&logoColor=38BDF8"></a>
-  <a href="https://linkedin.com/in/mehtab--hussain"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8"></a>
-  <a href="mailto:mahtabhussainofficial@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=38BDF8"></a>
-  <a href="https://github.com/mahtabhussainofficial"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8"></a>
-</p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mahtabhussainofficial&label=Profile%20views&color=0B1120&style=flat" alt="Profile visitor count">
-</p>
+[Portfolio](https://mahtabhussain.netlify.app/) · [LinkedIn](https://linkedin.com/in/mehtab--hussain) · [Email](mailto:mahtabhussainofficial@gmail.com) · [GitHub](https://github.com/mahtabhussainofficial)
 
-## About
+I'm a BSCS undergraduate who builds web applications end to end with Python. My projects cover APIs and data models as well as server-rendered pages, browser-side JavaScript, testing, and deployment. I'm currently an AI/ML intern at AbramSoft, contributing to Python and FastAPI REST APIs.
 
-I'm a BSCS undergraduate who builds Python backend systems with FastAPI, Flask and PostgreSQL. Currently an AI/ML intern at AbramSoft, I'm learning how data and machine learning can support the backends I build.
+**Looking for:** junior Python full-stack/web roles and internships.
 
-**Open to:** junior Python backend and AI/ML roles, internships, and remote work.
+## Selected work
 
-<p align="center">
-  <img src="assets/about.svg" alt="Python code introduction to Mehtab Hussain, a BSCS undergraduate, Python backend developer and AI/ML intern at AbramSoft in Lahore" width="100%">
-</p>
+### [Gupshup — full-stack social platform](https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform)
 
-## Tech stack
+[Live app](https://gupshup.blacktree-a2b26761.centralindia.azurecontainerapps.io/) · **FastAPI, PostgreSQL, SQLAlchemy, Jinja2, HTML/CSS, JavaScript, Docker, Azure**
 
-<p align="center">
-  <img src="assets/skills.svg" alt="Skills in use: Python, SQL, basic JavaScript, FastAPI, Flask, Pydantic, JWT and OAuth2, PostgreSQL, SQLite, SQLAlchemy, Alembic, HTML5, CSS3, Tailwind CSS, Jinja2, Docker, Microsoft Azure, Git, GitHub, Pytest, Postman, NumPy, Pandas, Matplotlib and Chart.js. Learning: Scikit-learn and machine learning fundamentals." width="100%">
-</p>
+One FastAPI application serves both the browser UI and JSON API, keeping authentication, validation, and permissions in one place. The project includes 28 API and page routes.
 
-## Journey
+- Built account and profile flows, published posts and drafts, likes, comments, search, sorting, and pagination.
+- Added JWT login, password recovery, validated profile-image uploads, and database migrations.
+- Deployed the Dockerized app to Azure; its 45-test suite runs against PostgreSQL.
 
-<p align="center">
-  <img src="assets/journey.svg" alt="Mehtab Hussain's education, additional work experience, AbramSoft internship, 2026 projects and certificates, and machine learning focus" width="100%">
-</p>
+### [Business Expense Tracker](https://github.com/mahtabhussainofficial/business-expense-tracker)
 
-## Projects
+**Flask, SQLite, Jinja2, HTML/CSS, Chart.js**
 
-<table>
-  <tr>
-    <td align="center" width="33.33%">
-      <a href="https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform"><img src="assets/project-1.svg" alt="Gupshup, a full-stack FastAPI social platform with JWT authentication, PostgreSQL, Docker, Pytest and an Azure deployment" width="100%"></a><br>
-      <a href="https://gupshup.blacktree-a2b26761.centralindia.azurecontainerapps.io/">Live demo</a>
-    </td>
-    <td align="center" width="33.33%">
-      <a href="https://github.com/mahtabhussainofficial/business-expense-tracker"><img src="assets/project-2.svg" alt="Business Expense Tracker, a multi-tenant Flask app with Admin and Staff access, Chart.js dashboards and SMTP alerts" width="100%"></a>
-    </td>
-    <td align="center" width="33.33%">
-      <a href="https://github.com/mahtabhussainofficial/Real-Estate-Analysis"><img src="assets/project-3.svg" alt="Real Estate Data Analysis of 500 synthetic Pakistan property listings using Pandas, NumPy, Matplotlib and Jupyter" width="100%"></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3" align="center">
-      <a href="https://github.com/mahtabhussainofficial/smart-file-organizer"><img src="assets/project-4.svg" alt="Smart File Organizer, a Python utility that sorts files into categories and records activity" width="32%"></a>
-    </td>
-  </tr>
-</table>
+A multi-company expense web app with company-scoped records and Admin/Staff permissions. It includes category dashboards, CSV exports, and email sign-in alerts.
 
-## Activity
+### [Real Estate Data Analysis](https://github.com/mahtabhussainofficial/Real-Estate-Analysis)
+
+**Python, Pandas, NumPy, Matplotlib, Jupyter**
+
+An end-to-end analysis of 500 **synthetic** property listings: removed 5 duplicates, handled 113 missing values, and produced 12 charts, 10 summary tables, and a five-page report. The findings demonstrate the analysis workflow, not the real Pakistan property market.
+
+### [Smart File Organizer](https://github.com/mahtabhussainofficial/smart-file-organizer)
+
+A small Python utility that sorts files by extension and logs its activity.
+
+## Technologies
+
+- **Backend:** Python, FastAPI, Flask, REST APIs, Pydantic
+- **Frontend:** HTML, CSS, Jinja2, JavaScript, Tailwind CSS, Chart.js
+- **Data:** PostgreSQL, SQLite, SQLAlchemy, Alembic, Pandas, NumPy, Matplotlib
+- **Testing and delivery:** Pytest, Postman, Docker, Microsoft Azure, Git, GitHub
+- **Learning:** Scikit-learn and machine learning fundamentals
+
+## Experience and education
+
+- **AI/ML Intern — AbramSoft** · Oct 2026–Present — Building Python/FastAPI REST APIs for future model integrations.
+- **BS Computer Science — Virtual University of Pakistan** · 2026–Present
+- **Certificates:** Responsive Web Design (freeCodeCamp) · Introduction to Data Science (Cisco Networking Academy)
+
+## GitHub activity
 
 <p align="center">
-  <img src="profile-3d-contrib/profile-night-green.svg" alt="3D visualization of Mehtab's GitHub contribution activity" width="100%">
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mahtabhussainofficial/mahtabhussainofficial/output/github-snake-dark.svg" alt="Animated snake following Mehtab's GitHub contribution activity" width="100%">
-</p>
-
-## Contact
-
-For junior Python backend or AI/ML opportunities, reach me by [email](mailto:mahtabhussainofficial@gmail.com), connect on [LinkedIn](https://linkedin.com/in/mehtab--hussain), or visit my [portfolio](https://mahtabhussain.netlify.app/).
-
-<p align="center">
-  <img src="assets/footer.svg" alt="Thanks for stopping by. Let's build something useful together." width="100%">
+  <img src="https://raw.githubusercontent.com/mahtabhussainofficial/mahtabhussainofficial/output/github-snake-dark.svg" alt="Animated view of my GitHub contribution activity" width="100%">
 </p>
