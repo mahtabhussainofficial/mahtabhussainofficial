@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://mahtabhussain.netlify.app/">
-    <img src="./assets/profile-banner.gif" width="100%" alt="Mehtab Hussain, also known as Mehtab Buttar or @buttar — Full-Stack Developer in Lahore, Pakistan, working with Python, FastAPI, Flask, JavaScript and PostgreSQL; open to remote roles" />
-  </a>
+  <img src="./assets/profile-banner.gif" width="100%" alt="Mehtab Hussain, also known as Mehtab Buttar or @buttar — Full-Stack Developer in Lahore, Pakistan, working with Python, FastAPI, Flask, JavaScript and PostgreSQL; open to remote roles" />
 </p>
 
 <h1 align="center">Mehtab Hussain @Buttar</h1>
@@ -15,8 +13,10 @@
 <p align="center">
   <a href="https://mahtabhussain.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0D1B2A?style=for-the-badge&logo=googlechrome&logoColor=00D1B2" alt="Mehtab Hussain developer portfolio" /></a>
   <a href="https://linkedin.com/in/mehtab--hussain"><img src="https://img.shields.io/badge/LinkedIn-0D1B2A?style=for-the-badge&logo=linkedin&logoColor=00D1B2" alt="Mehtab Hussain on LinkedIn" /></a>
-  <a href="mailto:mahtabhussainofficial@gmail.com"><img src="https://img.shields.io/badge/Email-0D1B2A?style=for-the-badge&logo=gmail&logoColor=00D1B2" alt="Email Mehtab Hussain" /></a>
   <a href="https://github.com/mahtabhussainofficial"><img src="https://img.shields.io/badge/GitHub-0D1B2A?style=for-the-badge&logo=github&logoColor=00D1B2" alt="Mehtab Hussain GitHub profile" /></a>
+  <a href="https://www.codewars.com/users/mahtabhussainofficial"><img src="https://img.shields.io/badge/Codewars-0D1B2A?style=for-the-badge&logo=codewars&logoColor=00D1B2" alt="Mehtab Hussain on Codewars" /></a>
+  <a href="https://www.instagram.com/mahtab_buttar/"><img src="https://img.shields.io/badge/Instagram-0D1B2A?style=for-the-badge&logo=instagram&logoColor=00D1B2" alt="Mehtab Hussain on Instagram" /></a>
+  <a href="mailto:mahtabhussainofficial@gmail.com"><img src="https://img.shields.io/badge/Email-0D1B2A?style=for-the-badge&logo=gmail&logoColor=00D1B2" alt="Email Mehtab Hussain" /></a>
 </p>
 
 <p align="center">
@@ -130,9 +130,11 @@ English · Urdu · Punjabi
 ---
 
 <p align="center">
-  <strong>Mehtab Hussain · Mehtab Buttar · @buttar</strong><br />
+  <strong>Mehtab Hussain · @buttar</strong><br />
   <a href="https://mahtabhussain.netlify.app/">Portfolio</a> ·
   <a href="https://linkedin.com/in/mehtab--hussain">LinkedIn</a> ·
   <a href="https://github.com/mahtabhussainofficial">GitHub</a> ·
+  <a href="https://www.codewars.com/users/mahtabhussainofficial">Codewars</a> ·
+  <a href="https://www.instagram.com/mahtab_buttar/">Instagram</a> ·
   <a href="mailto:mahtabhussainofficial@gmail.com">Email</a>
 </p>
