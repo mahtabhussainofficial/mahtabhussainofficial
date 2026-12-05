@@ -1,50 +1,65 @@
-<div align="center">
+<p align="center">
+  <a href="https://mahtabhussain.netlify.app/">
+    <img src="./assets/profile-banner.svg" width="100%" alt="Mehtab Hussain, also known as Mehtab Buttar or @buttar — Full-Stack Developer in Lahore, Pakistan, working with Python, FastAPI, Flask, JavaScript and PostgreSQL; open to remote roles" />
+  </a>
+</p>
 
-# Mehtab Hussain
+<h1 align="center">Mehtab Hussain · Mehtab Buttar · @buttar</h1>
 
-### Junior Python Backend Developer · FastAPI · Flask · PostgreSQL
+<p align="center">
+  <strong>Junior Full-Stack Developer | Python · FastAPI · Flask · JavaScript · PostgreSQL</strong><br />
+  Lahore, Pakistan · Open to junior and remote software development roles
+</p>
 
-**Building practical APIs and web apps — Lahore, Pakistan · Open to remote roles**
+<p align="center">
+  <a href="https://mahtabhussain.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0D1B2A?style=for-the-badge&logo=googlechrome&logoColor=00D1B2" alt="Mehtab Hussain developer portfolio" /></a>
+  <a href="https://linkedin.com/in/mehtab--hussain"><img src="https://img.shields.io/badge/LinkedIn-0D1B2A?style=for-the-badge&logo=linkedin&logoColor=00D1B2" alt="Mehtab Hussain on LinkedIn" /></a>
+  <a href="mailto:mahtabhussainofficial@gmail.com"><img src="https://img.shields.io/badge/Email-0D1B2A?style=for-the-badge&logo=gmail&logoColor=00D1B2" alt="Email Mehtab Hussain" /></a>
+  <a href="https://github.com/mahtabhussainofficial"><img src="https://img.shields.io/badge/GitHub-0D1B2A?style=for-the-badge&logo=github&logoColor=00D1B2" alt="Mehtab Hussain GitHub profile" /></a>
+</p>
 
-[Portfolio](https://mahtabhussain.netlify.app/) · [LinkedIn](https://linkedin.com/in/mehtab--hussain) · [Email](mailto:mahtabhussainofficial@gmail.com) · [GitHub](https://github.com/mahtabhussainofficial)
-
-<img src="https://komarev.com/ghpvc/?username=mahtabhussainofficial&label=Profile%20views&color=00D1B2&style=flat" alt="Profile views counter" />
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mahtabhussainofficial&label=PROFILE%20VISITORS&color=00D1B2&style=flat" alt="Profile visitor counter" />
+</p>
 
 ---
 
-## About me
+## About Me
 
-I'm a **BSCS student and Python backend developer** in Lahore, Pakistan. At AbramSoft, I work with a team to build FastAPI features and production REST APIs. I enjoy taking a feature from its data model and API design through validation, tests, and deployment—and I can also build the server-rendered pages that use those APIs.
+I'm **Mehtab Hussain**, also known by my personal brand **Mehtab Buttar** and the alias **@buttar**. I'm a **junior full-stack developer and BS Computer Science student** based in Lahore, Pakistan. My GitHub account is [@mahtabhussainofficial](https://github.com/mahtabhussainofficial).
 
-I'm looking for **paid internships and junior Python backend or web developer roles**, including remote opportunities. My hands-on work includes authentication, role-based access, PostgreSQL, automated testing, Docker, and Azure deployments.
+I build database-backed web applications from the user interface to the backend: responsive pages with HTML, CSS, JavaScript and Jinja2; REST APIs with Python, FastAPI or Flask; relational data models with PostgreSQL or SQLite; and automated tests and deployment with Docker and Azure. My internship focuses on Python backend development, while my personal projects show my end-to-end full-stack experience.
 
-## Remote-work fit
+I'm open to **junior full-stack developer, Python web developer, and remote software development roles** where I can contribute, learn from a team, and ship useful products.
 
-- **Location:** Lahore, Pakistan (UTC+5); open to remote opportunities.
-- **Roles:** Junior Python Backend Developer · Junior Web Developer · Python Developer Intern.
-- **Team experience:** Collaborate with engineers using Git to build, test, and maintain APIs.
-- **How I work:** I value clear requirements, small maintainable changes, useful tests, and straightforward communication.
+## Full-Stack Development at a Glance
 
-## Featured projects
+| Area | Tools and experience |
+| --- | --- |
+| **Frontend development** | HTML5, CSS3, JavaScript, Jinja2, Tailwind CSS, responsive pages, Chart.js |
+| **Backend development** | Python, FastAPI, Flask, REST APIs, Pydantic, JWT, OAuth2 |
+| **Databases** | PostgreSQL, SQLite, SQLAlchemy, Alembic, relational data modeling |
+| **Quality and delivery** | Pytest, Postman, Git, GitHub, Docker, Microsoft Azure |
+| **Data tools** | Pandas, NumPy, Matplotlib, Jupyter; learning Scikit-learn and ML fundamentals |
 
-### [Gupshup — full-stack social platform](https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform)
+## Featured Full-Stack Projects
 
-[Live app](https://gupshup.blacktree-a2b26761.centralindia.azurecontainerapps.io/) · **FastAPI, PostgreSQL, SQLAlchemy, Alembic, Pydantic, Jinja2, JavaScript, Docker, Azure**
+### [Gupshup — Full-Stack Social Platform](https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform)
 
-A social web application where one FastAPI codebase serves server-rendered pages and a JSON API, sharing authentication, validation, and authorization rules.
+[Open the live app](https://gupshup.blacktree-a2b26761.centralindia.azurecontainerapps.io/) · **Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Pydantic, Jinja2, HTML, CSS, JavaScript, Docker, Azure**
 
-- **28 routes** for registration, profiles, posts, drafts, likes, comments, search, sorting, and pagination.
-- JWT authentication, password change and reset, role-based permissions, and validated/resized profile-image uploads.
-- **45 automated Pytest tests** against PostgreSQL; schema changes managed with Alembic.
-- Containerized with Docker and deployed to Azure.
+A full-stack social web application: one FastAPI codebase serves server-rendered pages and a JSON API, with shared authentication, validation and authorization.
 
-### [Business Expense Tracker — multi-company web app](https://github.com/mahtabhussainofficial/business-expense-tracker)
+- **28 routes** covering registration, profiles, posts, drafts, likes, comments, search, sorting and pagination.
+- JWT authentication, password changes and resets, role-based permissions, and validated/resized profile image uploads.
+- **45 automated Pytest tests** against PostgreSQL; database schema changes managed with Alembic.
+- Dockerized and deployed to Microsoft Azure.
 
-**Flask, SQLAlchemy, SQLite, Jinja2, HTML/CSS, Chart.js**
+### [Business Expense Tracker — Multi-Company Web App](https://github.com/mahtabhussainofficial/business-expense-tracker)
 
-A multi-company income and expense application with company-scoped records and separate Admin and Staff permissions. Includes expense charts, CSV report export, and sign-in email alerts.
+**Python, Flask, SQLAlchemy, SQLite, Jinja2, HTML, CSS, Chart.js**
+
+A full-stack business expense web app with company-scoped records and Admin and Staff permissions. It includes income and expense workflows, category charts, CSV report export, and sign-in email alerts.
 
 ### [Real Estate Data Analysis](https://github.com/mahtabhussainofficial/Real-Estate-Analysis)
 
@@ -56,26 +71,18 @@ Cleaned and analyzed 500 synthetic property records across five cities, handling
 
 A Python utility that organizes files by extension and records file operations in an activity log.
 
-## Experience
+## Professional Experience
 
 **Python Backend Development Intern — AbramSoft (Pvt) Ltd** · Oct 2026–Present · Lahore, Pakistan
 
-- Built FastAPI backend features for **Surah Games**, including REST endpoints and database models for authentication, score tracking, and dashboard statistics.
-- Developed the **Kids Zone** backend module for Lokvirsa, a Punjabi language-learning platform, including content endpoints and learner-progress logic.
-- Collaborate with the engineering team using Git to build, test, and maintain production REST APIs.
+- Build and maintain Python/FastAPI REST API features as part of an engineering team.
+- Built backend features for **Surah Games**, including API endpoints and database models for authentication, score tracking, and dashboard statistics.
+- Developed the **Kids Zone** backend module for **Lokvirsa**, a Punjabi-language learning platform, including content endpoints and learner progress logic.
+- Use Git version control to collaborate, test, and maintain production API code.
 
-## Technical skills
+## Education & Certifications
 
-- **Languages:** Python, SQL, JavaScript
-- **Backend:** FastAPI, Flask, REST APIs, Pydantic, JWT, OAuth2
-- **Frontend:** HTML, CSS, Jinja2, Tailwind CSS, Chart.js
-- **Databases:** PostgreSQL, SQLite, SQLAlchemy, Alembic
-- **Testing & delivery:** Pytest, Postman, Git, GitHub, Docker, Microsoft Azure
-- **Data:** Pandas, NumPy, Matplotlib; currently learning machine-learning fundamentals with Scikit-learn
-
-## Education & certifications
-
-- **BS Computer Science** — Virtual University of Pakistan
+- **Bachelor of Science in Computer Science** — Virtual University of Pakistan
 - **Intermediate in Computer Science** — Govt. Graduate College of Science
 - **CS50P: Introduction to Programming with Python** — Harvard University (CS50)
 - **Introduction to Data Science** — Cisco Networking Academy
@@ -85,26 +92,38 @@ A Python utility that organizes files by extension and records file operations i
 
 English · Urdu · Punjabi
 
-## GitHub activity
+## GitHub Activity
 
-<div align="center">
+<p align="center"><strong>Animated 3D contribution calendar · Navy & cyan</strong></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mahtabhussainofficial/mahtabhussainofficial/output-3d-contrib/profile-cyan-animate.svg" alt="Mehtab Hussain's animated navy and cyan 3D GitHub contribution calendar" width="100%" />
+</p>
 
-**3D contribution calendar**
+<p align="center"><strong>Animated contribution snake</strong></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mahtabhussainofficial/mahtabhussainofficial/output/github-snake-dark.svg" alt="Animated navy and cyan snake tracing Mehtab Hussain's GitHub contributions" width="100%" />
+</p>
 
-<img src="https://raw.githubusercontent.com/mahtabhussainofficial/mahtabhussainofficial/output-3d-contrib/profile-cyan-animate.svg" alt="Animated three-dimensional GitHub contribution calendar in navy and cyan" width="100%" />
+## Frequently Asked Questions
 
-**Contribution snake**
+**Who is Mehtab Hussain (@buttar)?**  Mehtab Hussain, also known as Mehtab Buttar or @buttar, is a junior full-stack developer and BS Computer Science student in Lahore, Pakistan. His GitHub account is [@mahtabhussainofficial](https://github.com/mahtabhussainofficial).
 
-<img src="https://raw.githubusercontent.com/mahtabhussainofficial/mahtabhussainofficial/output/github-snake-dark.svg" alt="Animated snake following my GitHub contribution calendar, in navy and cyan" width="100%" />
+**What type of developer is Mehtab?**  He is a full-stack web developer with Python backend experience. He builds web interfaces, REST APIs, database-backed features, automated tests, and deployed applications.
 
-</div>
+**What technologies does Mehtab use?**  Python, FastAPI, Flask, JavaScript, HTML, CSS, Jinja2, PostgreSQL, SQLite, SQLAlchemy, Alembic, Pytest, Docker, and Azure.
 
-## Quick answers
+**Is Mehtab open to remote work?**  Yes. He is based in Lahore, Pakistan (UTC+5) and is open to remote junior full-stack, Python web development, and software development opportunities.
 
-**What roles is Mehtab Hussain looking for?**  Paid internships and junior Python backend or web developer roles, including remote positions.
+**Which full-stack projects has Mehtab built?**  Gupshup, a FastAPI and PostgreSQL social platform, and a Flask multi-company Business Expense Tracker. Both include frontend pages, backend features, and relational data.
 
-**What is Mehtab's backend stack?**  Python, FastAPI, Flask, REST APIs, PostgreSQL, SQLAlchemy, Alembic, and Pytest.
+**How can I contact Mehtab Hussain?**  Use [email](mailto:mahtabhussainofficial@gmail.com), [LinkedIn](https://linkedin.com/in/mehtab--hussain), or the [portfolio](https://mahtabhussain.netlify.app/).
 
-**Where is Mehtab based?**  Lahore, Pakistan (UTC+5), and open to remote work.
+---
 
-**How can I contact Mehtab?**  [Email](mailto:mahtabhussainofficial@gmail.com) · [LinkedIn](https://linkedin.com/in/mehtab--hussain) · [Portfolio](https://mahtabhussain.netlify.app/)
+<p align="center">
+  <strong>Mehtab Hussain · Mehtab Buttar · @buttar</strong><br />
+  <a href="https://mahtabhussain.netlify.app/">Portfolio</a> ·
+  <a href="https://linkedin.com/in/mehtab--hussain">LinkedIn</a> ·
+  <a href="https://github.com/mahtabhussainofficial">GitHub</a> ·
+  <a href="mailto:mahtabhussainofficial@gmail.com">Email</a>
+</p>
