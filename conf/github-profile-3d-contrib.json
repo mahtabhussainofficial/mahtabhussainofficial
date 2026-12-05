@@ -1,0 +1,19 @@
+[
+  {
+    "type": "normal",
+    "fileName": "profile-cyan-animate.svg",
+    "backgroundColor": "#0D1B2A",
+    "foregroundColor": "#E6F1F5",
+    "strongColor": "#00D1B2",
+    "weakColor": "#173247",
+    "radarColor": "#00D1B2",
+    "growingAnimation": true,
+    "contribColors": [
+      "#0D1B2A",
+      "#123448",
+      "#12627A",
+      "#00A6A6",
+      "#00D1B2"
+    ]
+  }
+]
