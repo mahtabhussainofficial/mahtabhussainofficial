@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="title desc">
+  <title id="title">Full-stack development workflow</title>
+  <desc id="desc">Frontend interface flows into a Python API, relational data, automated tests, and Docker and Azure deployment.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10Z" fill="#00D1B2" />
+    </marker>
+  </defs>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g fill="#0D1B2A" stroke="#00D1B2" stroke-width="2">
+      <rect x="12" y="30" width="194" height="102" rx="12" />
+      <rect x="258" y="30" width="194" height="102" rx="12" />
+      <rect x="504" y="30" width="194" height="102" rx="12" />
+      <rect x="750" y="30" width="194" height="102" rx="12" />
+      <rect x="996" y="30" width="194" height="102" rx="12" />
+    </g>
+    <g fill="none" stroke="#00D1B2" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M212 81H248" />
+      <path d="M458 81H494" />
+      <path d="M704 81H740" />
+      <path d="M950 81H986" />
+    </g>
+    <g fill="#00D1B2" font-size="13" font-weight="700" letter-spacing="1.5">
+      <text x="109" y="68">01 · FRONTEND</text>
+      <text x="355" y="68">02 · API</text>
+      <text x="601" y="68">03 · DATA</text>
+      <text x="847" y="68">04 · TESTS</text>
+      <text x="1093" y="68">05 · DEPLOY</text>
+    </g>
+    <g fill="#E6F1F5" font-size="14">
+      <text x="109" y="96">HTML · CSS · JavaScript</text>
+      <text x="355" y="96">FastAPI · Flask</text>
+      <text x="601" y="96">PostgreSQL · SQLite</text>
+      <text x="847" y="96">Pydantic · Pytest</text>
+      <text x="1093" y="96">Docker · Azure</text>
+    </g>
+  </g>
+</svg>

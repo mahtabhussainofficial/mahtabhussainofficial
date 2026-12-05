@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  <a href="https://mahtabhussain.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0D1B2A?style=for-the-badge&logo=googlechrome&logoColor=00D1B2" alt="Mehtab Hussain developer portfolio" /></a>
-  <a href="https://linkedin.com/in/mehtab--hussain"><img src="https://img.shields.io/badge/LinkedIn-0D1B2A?style=for-the-badge&logo=linkedin&logoColor=00D1B2" alt="Mehtab Hussain on LinkedIn" /></a>
-  <a href="https://github.com/mahtabhussainofficial"><img src="https://img.shields.io/badge/GitHub-0D1B2A?style=for-the-badge&logo=github&logoColor=00D1B2" alt="Mehtab Hussain GitHub profile" /></a>
-  <a href="https://www.codewars.com/users/mahtabhussainofficial"><img src="https://img.shields.io/badge/Codewars-0D1B2A?style=for-the-badge&logo=codewars&logoColor=00D1B2" alt="Mehtab Hussain on Codewars" /></a>
-  <a href="https://www.instagram.com/mahtab_buttar/"><img src="https://img.shields.io/badge/Instagram-0D1B2A?style=for-the-badge&logo=instagram&logoColor=00D1B2" alt="Mehtab Hussain on Instagram" /></a>
-  <a href="mailto:mahtabhussainofficial@gmail.com"><img src="https://img.shields.io/badge/Email-0D1B2A?style=for-the-badge&logo=gmail&logoColor=00D1B2" alt="Email Mehtab Hussain" /></a>
+  <a href="https://mahtabhussain.netlify.app/">Portfolio</a> ·
+  <a href="https://linkedin.com/in/mehtab--hussain">LinkedIn</a> ·
+  <a href="https://github.com/mahtabhussainofficial">GitHub</a> ·
+  <a href="https://www.codewars.com/users/mahtabhussainofficial">Codewars</a> ·
+  <a href="https://www.instagram.com/mahtab_buttar/">Instagram</a> ·
+  <a href="mailto:mahtabhussainofficial@gmail.com">Email</a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <a href="#featured-full-stack-projects">Projects</a> ·
+  <a href="#featured-projects">Projects</a> ·
   <a href="#full-stack-development-at-a-glance">Skills</a> ·
   <a href="#professional-experience">Experience</a> ·
   <a href="#github-activity">GitHub activity</a> ·
@@ -46,19 +46,11 @@ At **AbramSoft**, my internship is focused on developing and maintaining product
 
 ## How I Build a Full-Stack Feature
 
-A typical feature moves from a usable interface to a tested, deployed application:
+A feature moves from a usable interface to a tested, deployed application:
 
-```mermaid
-flowchart LR
-  UI["Browser UI<br/>HTML · CSS · JavaScript · Jinja2"] --> API["Python API<br/>FastAPI · Flask"]
-  API --> DATA["Relational data<br/>PostgreSQL · SQLite"]
-  DATA --> TESTS["Validation & tests<br/>Pydantic · Pytest"]
-  TESTS --> SHIP["Deployment<br/>Docker · Azure"]
-
-  classDef stage fill:#0D1B2A,stroke:#00D1B2,color:#E6F1F5,stroke-width:1.5px;
-  class UI,API,DATA,TESTS,SHIP stage;
-  linkStyle default stroke:#00D1B2,stroke-width:2px;
-```
+<p align="center">
+  <img src="./assets/full-stack-flow.svg" alt="Full-stack workflow: frontend interface, Python API, relational data, automated tests, then Docker and Azure deployment" width="100%" />
+</p>
 
 ## Full-Stack Development at a Glance
 
@@ -70,34 +62,42 @@ flowchart LR
 | **Quality and delivery** | Pytest, Postman, Git, GitHub, Docker, Microsoft Azure |
 | **Data tools** | Pandas, NumPy, Matplotlib, Jupyter; learning Scikit-learn and ML fundamentals |
 
-## Featured Full-Stack Projects
+## Featured Projects
 
-### [Gupshup — Full-Stack Social Platform](https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform)
-
-[Open the live app](https://gupshup.blacktree-a2b26761.centralindia.azurecontainerapps.io/) · **Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Pydantic, Jinja2, HTML, CSS, JavaScript, Docker, Azure**
-
-A full-stack social web application: one FastAPI codebase serves server-rendered pages and a JSON API, with shared authentication, validation and authorization.
-
-- **28 routes** covering registration, profiles, posts, drafts, likes, comments, search, sorting and pagination.
-- JWT authentication, password changes and resets, role-based permissions, and validated/resized profile image uploads.
-- **45 automated Pytest tests** against PostgreSQL; database schema changes managed with Alembic.
-- Dockerized and deployed to Microsoft Azure.
-
-### [Business Expense Tracker — Multi-Company Web App](https://github.com/mahtabhussainofficial/business-expense-tracker)
-
-**Python, Flask, SQLAlchemy, SQLite, Jinja2, HTML, CSS, Chart.js**
-
-A full-stack business expense web app with company-scoped records and Admin and Staff permissions. It includes income and expense workflows, category charts, CSV report export, and sign-in email alerts.
-
-### [Real Estate Data Analysis](https://github.com/mahtabhussainofficial/Real-Estate-Analysis)
-
-**Python, Pandas, NumPy, Matplotlib, Jupyter Notebook**
-
-Cleaned and analyzed 500 synthetic property records across five cities, handling missing values and duplicates. Produced 12 charts, 10 summary tables, and a five-page report. The findings describe only the synthetic dataset, not the real estate market.
-
-### [Smart File Organizer](https://github.com/mahtabhussainofficial/smart-file-organizer)
-
-A Python utility that organizes files by extension and records file operations in an activity log.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform">Gupshup</a></h3>
+      <p><strong>Full-stack social platform</strong></p>
+      <p>One FastAPI codebase serves responsive Jinja2 pages and a JSON API, with shared authentication, validation, and permissions.</p>
+      <p><strong>28 routes · 45 PostgreSQL tests · Azure deployment</strong></p>
+      <p><strong>Stack:</strong> FastAPI · PostgreSQL · SQLAlchemy · JavaScript · Docker</p>
+      <p><a href="https://gupshup.blacktree-a2b26761.centralindia.azurecontainerapps.io/">Live app</a> · <a href="https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mahtabhussainofficial/business-expense-tracker">Business Expense Tracker</a></h3>
+      <p><strong>Multi-company Flask web app</strong></p>
+      <p>Company-scoped income and expense workflows with separate Admin and Staff permissions, category charts, CSV exports, and sign-in email alerts.</p>
+      <p><strong>12 routes · 3 relational tables</strong></p>
+      <p><strong>Stack:</strong> Flask · SQLAlchemy · SQLite · Jinja2 · Chart.js</p>
+      <p><a href="https://github.com/mahtabhussainofficial/business-expense-tracker">View source</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mahtabhussainofficial/Real-Estate-Analysis">Real Estate Data Analysis</a></h3>
+      <p>Cleaned and analyzed <strong>500 synthetic property records</strong> across five cities; handled missing values and duplicates, then produced 12 charts, 10 summary tables, and a five-page report.</p>
+      <p><strong>Stack:</strong> Python · Pandas · NumPy · Matplotlib · Jupyter</p>
+      <p><a href="https://github.com/mahtabhussainofficial/Real-Estate-Analysis">View source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mahtabhussainofficial/smart-file-organizer">Smart File Organizer</a></h3>
+      <p>A small Python utility that sorts files into folders by extension and records file operations in an activity log.</p>
+      <p><strong>Stack:</strong> Python · File handling · Logging</p>
+      <p><a href="https://github.com/mahtabhussainofficial/smart-file-organizer">View source</a></p>
+    </td>
+  </tr>
+</table>
 
 ## Professional Experience
 
