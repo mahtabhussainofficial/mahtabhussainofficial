@@ -1,11 +1,14 @@
 <p align="center">
-  <img src="./assets/profile-banner.gif" width="100%" alt="Mehtab Hussain, also known as Mehtab Buttar or @buttar — Full-Stack Developer in Lahore, Pakistan, working with Python, FastAPI, Flask, JavaScript and PostgreSQL; open to remote roles" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.gif" />
+    <img src="./assets/profile-banner.gif" width="100%" alt="Mehtab Hussain, also known as Mehtab Buttar or @buttar — Full-Stack Developer in Lahore, Pakistan, working with Python, FastAPI, Flask, JavaScript and PostgreSQL; open to remote roles" />
+  </picture>
 </p>
 
 <h1 align="center">Mehtab Hussain @Buttar</h1>
 
 <p align="center">
-  <strong>Junior Full-Stack Developer </strong><br />
+  <strong>Junior Full-Stack Developer</strong><br />
   Python · FastAPI · Flask · JavaScript · PostgreSQL<br />
   Lahore, Pakistan · Open to junior and remote software development roles
 </p>
@@ -40,6 +43,22 @@ I'm **Mehtab Hussain**, a **junior full-stack developer and BS Computer Science 
 I work with **Python (FastAPI or Flask)** on the backend and **HTML, CSS, JavaScript, and Jinja2** on the frontend. I design REST endpoints and relational schemas, then connect them to useful web pages and workflows. In Gupshup, I built a 28-route social platform with JWT authentication, PostgreSQL, 45 Pytest tests, Docker, and an Azure deployment. My other projects include company-scoped access controls, expense reporting, charts, and CSV exports.
 
 At **AbramSoft**, my internship is focused on developing and maintaining production FastAPI features, including authentication, score tracking, dashboard statistics, and learning-platform progress logic. I’m interested in junior full-stack, Python web development, and remote software development roles where I can contribute across the stack and grow with an engineering team.
+
+## How I Build a Full-Stack Feature
+
+A typical feature moves from a usable interface to a tested, deployed application:
+
+```mermaid
+flowchart LR
+  UI["Browser UI<br/>HTML · CSS · JavaScript · Jinja2"] --> API["Python API<br/>FastAPI · Flask"]
+  API --> DATA["Relational data<br/>PostgreSQL · SQLite"]
+  DATA --> TESTS["Validation & tests<br/>Pydantic · Pytest"]
+  TESTS --> SHIP["Deployment<br/>Docker · Azure"]
+
+  classDef stage fill:#0D1B2A,stroke:#00D1B2,color:#E6F1F5,stroke-width:1.5px;
+  class UI,API,DATA,TESTS,SHIP stage;
+  linkStyle default stroke:#00D1B2,stroke-width:2px;
+```
 
 ## Full-Stack Development at a Glance
 
