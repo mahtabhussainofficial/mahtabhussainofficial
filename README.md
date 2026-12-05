@@ -4,10 +4,11 @@
   </a>
 </p>
 
-<h1 align="center">Mehtab Hussain · Mehtab Buttar · @buttar</h1>
+<h1 align="center">Mehtab Hussain</h1>
 
 <p align="center">
-  <strong>Junior Full-Stack Developer | Python · FastAPI · Flask · JavaScript · PostgreSQL</strong><br />
+  <strong>Junior Full-Stack Developer · @buttar</strong><br />
+  Python · FastAPI · Flask · JavaScript · PostgreSQL<br />
   Lahore, Pakistan · Open to junior and remote software development roles
 </p>
 
@@ -26,11 +27,11 @@
 
 ## About Me
 
-I'm **Mehtab Hussain**, also known by my personal brand **Mehtab Buttar** and the alias **@buttar**. I'm a **junior full-stack developer and BS Computer Science student** based in Lahore, Pakistan. My GitHub account is [@mahtabhussainofficial](https://github.com/mahtabhussainofficial).
+I'm **Mehtab Hussain**, a **junior full-stack developer and BS Computer Science student** based in Lahore, Pakistan. I build complete, database-backed web applications—from responsive browser interfaces to Python APIs, data models, automated tests, and deployment. My GitHub profile is [@mahtabhussainofficial](https://github.com/mahtabhussainofficial).
 
-I build database-backed web applications from the user interface to the backend: responsive pages with HTML, CSS, JavaScript and Jinja2; REST APIs with Python, FastAPI or Flask; relational data models with PostgreSQL or SQLite; and automated tests and deployment with Docker and Azure. My internship focuses on Python backend development, while my personal projects show my end-to-end full-stack experience.
+I work with **Python (FastAPI or Flask)** on the backend and **HTML, CSS, JavaScript, and Jinja2** on the frontend. I design REST endpoints and relational schemas, then connect them to useful web pages and workflows. In Gupshup, I built a 28-route social platform with JWT authentication, PostgreSQL, 45 Pytest tests, Docker, and an Azure deployment. My other projects include company-scoped access controls, expense reporting, charts, and CSV exports.
 
-I'm open to **junior full-stack developer, Python web developer, and remote software development roles** where I can contribute, learn from a team, and ship useful products.
+At **AbramSoft**, my internship is focused on developing and maintaining production FastAPI features, including authentication, score tracking, dashboard statistics, and learning-platform progress logic. I’m interested in junior full-stack, Python web development, and remote software development roles where I can contribute across the stack and grow with an engineering team.
 
 ## Full-Stack Development at a Glance
 
@@ -106,7 +107,7 @@ English · Urdu · Punjabi
 
 ## Frequently Asked Questions
 
-**Who is Mehtab Hussain (@buttar)?**  Mehtab Hussain, also known as Mehtab Buttar or @buttar, is a junior full-stack developer and BS Computer Science student in Lahore, Pakistan. His GitHub account is [@mahtabhussainofficial](https://github.com/mahtabhussainofficial).
+**Who is Mehtab Hussain?**  Mehtab Hussain, also known as Mehtab Buttar, is a junior full-stack developer and BS Computer Science student in Lahore, Pakistan. His GitHub account is [@mahtabhussainofficial](https://github.com/mahtabhussainofficial).
 
 **What type of developer is Mehtab?**  He is a full-stack web developer with Python backend experience. He builds web interfaces, REST APIs, database-backed features, automated tests, and deployed applications.
 
