@@ -1,13 +1,13 @@
 <p align="center">
   <a href="https://mahtabhussain.netlify.app/">
-    <img src="./assets/profile-banner.svg" width="100%" alt="Mehtab Hussain, also known as Mehtab Buttar or @buttar — Full-Stack Developer in Lahore, Pakistan, working with Python, FastAPI, Flask, JavaScript and PostgreSQL; open to remote roles" />
+    <img src="./assets/profile-banner.gif" width="100%" alt="Mehtab Hussain, also known as Mehtab Buttar or @buttar — Full-Stack Developer in Lahore, Pakistan, working with Python, FastAPI, Flask, JavaScript and PostgreSQL; open to remote roles" />
   </a>
 </p>
 
-<h1 align="center">Mehtab Hussain</h1>
+<h1 align="center">Mehtab Hussain @Buttar</h1>
 
 <p align="center">
-  <strong>Junior Full-Stack Developer · @buttar</strong><br />
+  <strong>Junior Full-Stack Developer </strong><br />
   Python · FastAPI · Flask · JavaScript · PostgreSQL<br />
   Lahore, Pakistan · Open to junior and remote software development roles
 </p>
@@ -23,11 +23,19 @@
   <img src="https://komarev.com/ghpvc/?username=mahtabhussainofficial&label=PROFILE%20VISITORS&color=00D1B2&style=flat" alt="Profile visitor counter" />
 </p>
 
+<p align="center">
+  <a href="#featured-full-stack-projects">Projects</a> ·
+  <a href="#full-stack-development-at-a-glance">Skills</a> ·
+  <a href="#professional-experience">Experience</a> ·
+  <a href="#github-activity">GitHub activity</a> ·
+  <a href="mailto:mahtabhussainofficial@gmail.com">Contact</a>
+</p>
+
 ---
 
 ## About Me
 
-I'm **Mehtab Hussain**, a **junior full-stack developer and BS Computer Science student** based in Lahore, Pakistan. I build complete, database-backed web applications—from responsive browser interfaces to Python APIs, data models, automated tests, and deployment. My GitHub profile is [@mahtabhussainofficial](https://github.com/mahtabhussainofficial).
+I'm **Mehtab Hussain**, a **junior full-stack developer and BS Computer Science student** based in Lahore, Pakistan. I build complete, database-backed web applications—from responsive browser interfaces to Python APIs, data models, automated tests, and deployment.
 
 I work with **Python (FastAPI or Flask)** on the backend and **HTML, CSS, JavaScript, and Jinja2** on the frontend. I design REST endpoints and relational schemas, then connect them to useful web pages and workflows. In Gupshup, I built a 28-route social platform with JWT authentication, PostgreSQL, 45 Pytest tests, Docker, and an Azure deployment. My other projects include company-scoped access controls, expense reporting, charts, and CSV exports.
 
