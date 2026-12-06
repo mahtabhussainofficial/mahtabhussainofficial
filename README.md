@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  <a href="https://mahtabhussain.netlify.app/">Portfolio</a> ·
-  <a href="https://linkedin.com/in/mehtab--hussain">LinkedIn</a> ·
-  <a href="https://github.com/mahtabhussainofficial">GitHub</a> ·
-  <a href="https://www.codewars.com/users/mahtabhussainofficial">Codewars</a> ·
-  <a href="https://www.instagram.com/mahtab_buttar/">Instagram</a> ·
-  <a href="mailto:mahtabhussainofficial@gmail.com">Email</a>
+  <a href="https://mahtabhussain.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0D1B2A?style=flat-square&logo=googlechrome&logoColor=00D1B2" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/mehtab--hussain"><img src="https://img.shields.io/badge/LinkedIn-0D1B2A?style=flat-square&logo=linkedin&logoColor=00D1B2" alt="LinkedIn" /></a>
+  <a href="https://github.com/mahtabhussainofficial"><img src="https://img.shields.io/badge/GitHub-0D1B2A?style=flat-square&logo=github&logoColor=00D1B2" alt="GitHub" /></a>
+  <a href="https://www.codewars.com/users/mahtabhussainofficial"><img src="https://img.shields.io/badge/Codewars-0D1B2A?style=flat-square&logo=codewars&logoColor=00D1B2" alt="Codewars" /></a>
+  <a href="https://www.instagram.com/mahtab_buttar/"><img src="https://img.shields.io/badge/Instagram-0D1B2A?style=flat-square&logo=instagram&logoColor=00D1B2" alt="Instagram" /></a>
+  <a href="mailto:mahtabhussainofficial@gmail.com"><img src="https://img.shields.io/badge/Email-0D1B2A?style=flat-square&logo=gmail&logoColor=00D1B2" alt="Email" /></a>
 </p>
 
 <p align="center">
@@ -27,11 +27,11 @@
 </p>
 
 <p align="center">
-  <a href="#featured-projects">Projects</a> ·
-  <a href="#full-stack-development-at-a-glance">Skills</a> ·
-  <a href="#professional-experience">Experience</a> ·
-  <a href="#github-activity">GitHub activity</a> ·
-  <a href="mailto:mahtabhussainofficial@gmail.com">Contact</a>
+  <a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-0D1B2A?style=flat-square&logo=github&logoColor=00D1B2" alt="Jump to featured projects" /></a>
+  <a href="#full-stack-development-at-a-glance"><img src="https://img.shields.io/badge/Skills-0D1B2A?style=flat-square&logo=python&logoColor=00D1B2" alt="Jump to technical skills" /></a>
+  <a href="#professional-experience"><img src="https://img.shields.io/badge/Experience-0D1B2A?style=flat-square&logo=readme&logoColor=00D1B2" alt="Jump to professional experience" /></a>
+  <a href="#github-activity"><img src="https://img.shields.io/badge/Activity-0D1B2A?style=flat-square&logo=github&logoColor=00D1B2" alt="Jump to GitHub activity" /></a>
+  <a href="mailto:mahtabhussainofficial@gmail.com"><img src="https://img.shields.io/badge/Contact-0D1B2A?style=flat-square&logo=minutemailer&logoColor=00D1B2" alt="Contact Mehtab" /></a>
 </p>
 
 ---
@@ -67,16 +67,18 @@ A feature moves from a usable interface to a tested, deployed application:
 <table>
   <tr>
     <td width="50%" valign="top">
+      <p><sub>01 / FULL-STACK PRODUCT</sub></p>
       <h3><a href="https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform">Gupshup</a></h3>
-      <p><strong>Full-stack social platform</strong></p>
+      <p><strong>Social platform · Web + JSON API</strong></p>
       <p>One FastAPI codebase serves responsive Jinja2 pages and a JSON API, with shared authentication, validation, and permissions.</p>
       <p><strong>28 routes · 45 PostgreSQL tests · Azure deployment</strong></p>
       <p><strong>Stack:</strong> FastAPI · PostgreSQL · SQLAlchemy · JavaScript · Docker</p>
       <p><a href="https://gupshup.blacktree-a2b26761.centralindia.azurecontainerapps.io/">Live app</a> · <a href="https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform">Source code</a></p>
     </td>
     <td width="50%" valign="top">
+      <p><sub>02 / BUSINESS WEB APP</sub></p>
       <h3><a href="https://github.com/mahtabhussainofficial/business-expense-tracker">Business Expense Tracker</a></h3>
-      <p><strong>Multi-company Flask web app</strong></p>
+      <p><strong>Multi-company finance dashboard</strong></p>
       <p>Company-scoped income and expense workflows with separate Admin and Staff permissions, category charts, CSV exports, and sign-in email alerts.</p>
       <p><strong>12 routes · 3 relational tables</strong></p>
       <p><strong>Stack:</strong> Flask · SQLAlchemy · SQLite · Jinja2 · Chart.js</p>
@@ -85,12 +87,14 @@ A feature moves from a usable interface to a tested, deployed application:
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <p><sub>03 / DATA ANALYSIS</sub></p>
       <h3><a href="https://github.com/mahtabhussainofficial/Real-Estate-Analysis">Real Estate Data Analysis</a></h3>
       <p>Cleaned and analyzed <strong>500 synthetic property records</strong> across five cities; handled missing values and duplicates, then produced 12 charts, 10 summary tables, and a five-page report.</p>
       <p><strong>Stack:</strong> Python · Pandas · NumPy · Matplotlib · Jupyter</p>
       <p><a href="https://github.com/mahtabhussainofficial/Real-Estate-Analysis">View source</a></p>
     </td>
     <td width="50%" valign="top">
+      <p><sub>04 / PYTHON UTILITY</sub></p>
       <h3><a href="https://github.com/mahtabhussainofficial/smart-file-organizer">Smart File Organizer</a></h3>
       <p>A small Python utility that sorts files into folders by extension and records file operations in an activity log.</p>
       <p><strong>Stack:</strong> Python · File handling · Logging</p>
