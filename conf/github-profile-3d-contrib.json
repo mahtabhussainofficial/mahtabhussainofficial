@@ -2,18 +2,18 @@
   {
     "type": "normal",
     "fileName": "profile-cyan-animate.svg",
-    "backgroundColor": "#0D1B2A",
-    "foregroundColor": "#E6F1F5",
-    "strongColor": "#00D1B2",
-    "weakColor": "#173247",
-    "radarColor": "#00D1B2",
+    "backgroundColor": "#0A0A0A",
+    "foregroundColor": "#E9E9E9",
+    "strongColor": "#80FF00",
+    "weakColor": "#1E2A10",
+    "radarColor": "#80FF00",
     "growingAnimation": true,
     "contribColors": [
-      "#0D1B2A",
-      "#123448",
-      "#12627A",
-      "#00A6A6",
-      "#00D1B2"
+      "#0A0A0A",
+      "#233A00",
+      "#3D6600",
+      "#5FA800",
+      "#80FF00"
     ]
   }
 ]
