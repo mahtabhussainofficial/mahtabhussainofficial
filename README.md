@@ -18,9 +18,11 @@
 
 ---
 
-I'm **Mehtab Hussain** (also known as **Mehtab Buttar** or **@buttar**), a Computer Science student and full-stack web developer in Lahore. I like building a feature all the way through: the screen a person uses, the API behind it, and the data model that keeps it working.
+I'm **Mehtab Hussain** (also known as **Mehtab Buttar** or **@buttar**), a full-stack web developer based in **Lahore, Pakistan**. I build and maintain database-backed web applications, working across Python APIs, data models, and responsive interfaces.
 
-Most of my hands-on work so far is with **Python, FastAPI, Flask, SQLAlchemy, PostgreSQL, JavaScript, and Jinja2**. I currently work on learning-platform features at **AbramSoft (Pvt) Ltd**. I'm adding **React.js** to my frontend toolkit and exploring **AI/ML fundamentals**—areas I'm actively learning, not presenting as production experience.
+At **AbramSoft (Pvt) Ltd**, I contribute to learning products including Surah Games and Lokvirsa. My work spans FastAPI services, SQLAlchemy models, authentication and learner-progress features, with testing and frontend integration as part of delivery.
+
+I'm currently exploring **AI/ML fundamentals with Python**.
 
 ## What I'm working on
 
@@ -62,15 +64,17 @@ I contribute to web features for learning products, working across Python APIs, 
   </tr>
 </table>
 
-## Tools I use
+## Technical stack
 
-- **Backend:** Python, FastAPI, Flask, Pydantic, REST APIs
-- **Frontend:** JavaScript, HTML, CSS, Jinja2, Tailwind CSS
-- **Data:** PostgreSQL, SQLite, SQLAlchemy, Alembic
-- **Testing & delivery:** Pytest, Postman, Git, GitHub Actions, Docker, Microsoft Azure
-- **Data analysis:** Pandas, NumPy, Matplotlib, Jupyter
-
-**Learning now:** React.js and AI/ML fundamentals with Python.
+| Area | Technologies |
+| --- | --- |
+| **Backend & APIs** | Python · FastAPI · Flask · Pydantic · REST APIs |
+| **Frontend** | JavaScript · HTML5 · CSS3 · Jinja2 · Tailwind CSS · React.js |
+| **Databases & ORM** | PostgreSQL · SQLite · SQLAlchemy · Alembic |
+| **Testing** | Pytest · Postman |
+| **Version control & delivery** | Git · GitHub Actions · Docker · Microsoft Azure |
+| **Data analysis** | Pandas · NumPy · Matplotlib · Jupyter |
+| **Currently exploring** | AI/ML fundamentals with Python |
 
 ## Education
 
