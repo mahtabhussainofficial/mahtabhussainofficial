@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Mehtab Hussain, full-stack web developer based in Lahore, Pakistan" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Mehtab Hussain, full-stack web developer in Lahore, Pakistan, working with Python, FastAPI, Flask, JavaScript, and PostgreSQL" />
 </p>
 
 <h1 align="center">Hi, I'm Mehtab Hussain</h1>
@@ -17,11 +17,23 @@
 
 ---
 
-## About
+## About Me
 
-I'm a full-stack web developer and Computer Science student who enjoys turning product requirements into useful, maintainable web applications. I work primarily with **Python** on the backend and **JavaScript, HTML, and CSS** on the frontend, connecting the two with relational databases and well-defined APIs.
+I'm **Mehtab Hussain**, also known online as **Mehtab Buttar** or **@buttar**. I'm a full-stack web developer based in **Lahore, Pakistan**, and a Computer Science student. I build practical web applications with **Python** on the backend, **JavaScript, HTML, and CSS** on the frontend, and relational databases behind well-defined APIs.
 
-I currently work as a **Web Developer Intern at AbramSoft (Pvt) Ltd**, contributing to learning-platform features. I value clear code, thoughtful data models, reliable tests, and interfaces that are straightforward to use.
+I currently work as a **Web Developer Intern at AbramSoft (Pvt) Ltd**, contributing to learning-platform features. My day-to-day interests include API design, data modeling, authentication, automated testing, and building interfaces that are straightforward to use.
+
+### At a glance
+
+| | |
+| --- | --- |
+| **Role** | Full-Stack Web Developer |
+| **Location** | Lahore, Pakistan (PKT, UTC+5) |
+| **Backend** | Python, FastAPI, Flask |
+| **Frontend** | JavaScript, HTML, CSS, Jinja2 |
+| **Databases** | PostgreSQL, SQLite |
+| **Currently** | Web Developer Intern at AbramSoft; BS Computer Science student |
+| **Availability** | Full-time, remote, and contract opportunities |
 
 <p align="center">
   <img src="./assets/full-stack-flow.svg" width="100%" alt="A full-stack workflow spanning frontend, API, database, testing, and deployment" />
@@ -55,18 +67,18 @@ A small Python utility that organizes files by extension and records file operat
 
 **Stack:** Python · File handling · Logging
 
-## Skills & tools
+## Skills & technologies
 
 | Area | Technologies and practices |
 | --- | --- |
-| **Backend** | Python, FastAPI, Flask, REST APIs, Pydantic |
-| **Frontend** | HTML, CSS, JavaScript, Jinja2, Tailwind CSS, responsive interfaces |
-| **Data** | PostgreSQL, SQLite, SQLAlchemy, Alembic, relational data modeling |
-| **Quality** | Pytest, API testing with Postman, input validation, authentication and authorization |
-| **Delivery** | Git, GitHub, GitHub Actions, Docker, Microsoft Azure |
+| **Backend development** | Python, FastAPI, Flask, REST APIs, Pydantic, authentication and authorization |
+| **Frontend development** | JavaScript, HTML, CSS, Jinja2, Tailwind CSS, responsive interfaces |
+| **Databases** | PostgreSQL, SQLite, SQLAlchemy, Alembic, relational data modeling |
+| **Testing & API tools** | Pytest, Postman, input validation |
+| **Development & deployment** | Git, GitHub, GitHub Actions, Docker, Microsoft Azure |
 | **Data analysis** | Pandas, NumPy, Matplotlib, Jupyter, scikit-learn |
 
-I enjoy working across the full feature lifecycle: understanding the requirement, shaping the data model and API, building the interface, testing the behavior, and helping get the change deployed.
+I enjoy working across the full feature lifecycle: understanding a requirement, shaping the data model and API, building the interface, testing behavior, and helping ship the change.
 
 ## Experience
 
@@ -87,6 +99,40 @@ Contribute to web application features for learning platforms, working with Pyth
 - **Responsive Web Design** — freeCodeCamp
 
 **Languages:** English · Urdu · Punjabi
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mahtabhussainofficial&amp;hide_border=true&amp;background=0A0A0A&amp;ring=80FF00&amp;fire=80FF00&amp;currStreakNum=FFFFFF&amp;currStreakLabel=80FF00&amp;sideNums=FFFFFF&amp;sideLabels=D6D6D6&amp;dates=8A8A8A" alt="GitHub contribution streak for Mehtab Hussain" />
+</p>
+
+<p align="center"><strong>3D contribution calendar</strong></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mahtabhussainofficial/mahtabhussainofficial/output-3d-contrib/profile-cyan-animate.svg" width="100%" alt="Animated 3D GitHub contribution calendar for Mehtab Hussain" />
+</p>
+
+<p align="center"><strong>Contribution snake</strong></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mahtabhussainofficial/mahtabhussainofficial/output/github-snake-dark.svg" width="100%" alt="Animated snake following Mehtab Hussain's GitHub contribution graph" />
+</p>
+
+## Frequently asked questions
+
+### What kind of developer is Mehtab Hussain?
+
+Mehtab Hussain is a full-stack web developer in Lahore, Pakistan. He builds web applications using Python frameworks such as FastAPI and Flask, JavaScript-based frontends, and PostgreSQL or SQLite databases.
+
+### What technologies does Mehtab use?
+
+His main tools include Python, FastAPI, Flask, JavaScript, HTML, CSS, Jinja2, PostgreSQL, SQLite, SQLAlchemy, Pytest, Docker, and Azure.
+
+### Is Mehtab available for remote work?
+
+Yes. Mehtab is open to full-time, remote, and contract opportunities. Contact him at [mahtabhussainofficial@gmail.com](mailto:mahtabhussainofficial@gmail.com).
+
+### Where can I see Mehtab's work?
+
+Browse the [featured projects above](#featured-projects), visit the [portfolio](https://mahtabhussain.netlify.app/), or explore [all GitHub repositories](https://github.com/mahtabhussainofficial?tab=repositories).
 
 ## Get in touch
 
