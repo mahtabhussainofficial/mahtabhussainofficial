@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://mahtabhussain.netlify.app/">Portfolio</a> ·
-  <a href="https://linkedin.com/in/mehtab--hussain">LinkedIn</a> ·
-  <a href="https://www.codewars.com/users/mahtabhussainofficial">Codewars</a> ·
-  <a href="https://github.com/mahtabhussainofficial?tab=repositories">Projects</a> ·
-  <a href="mailto:mahtabhussainofficial@gmail.com">Email</a>
+  <a href="https://mahtabhussain.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-80FF00?style=for-the-badge&amp;labelColor=171a14" alt="Visit portfolio" /></a>
+  <a href="https://linkedin.com/in/mehtab--hussain"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+  <a href="https://www.codewars.com/users/mahtabhussainofficial"><img src="https://img.shields.io/badge/Codewars-Profile-B1361E?style=for-the-badge" alt="View Codewars profile" /></a>
+  <a href="https://github.com/mahtabhussainofficial?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-80FF00?style=for-the-badge&amp;labelColor=171a14" alt="Explore projects" /></a>
+  <a href="mailto:mahtabhussainofficial@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-80FF00?style=for-the-badge&amp;labelColor=171a14" alt="Send an email" /></a>
 </p>
 
 ---
