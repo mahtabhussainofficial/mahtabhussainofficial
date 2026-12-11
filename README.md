@@ -18,7 +18,7 @@
 
 ---
 
-I'm **Mehtab Hussain** (also known as **Mehtab Buttar** or **@buttar**), a full-stack web developer based in **Lahore, Pakistan**. I build and maintain database-backed web applications, working across Python APIs, data models, and responsive interfaces.
+I'm **Mehtab Hussain** (also known as **Mehtab Buttar** ), a full-stack web developer based in **Lahore, Pakistan**. I build and maintain database-backed web applications, working across Python APIs, data models, and responsive interfaces.
 
 At **AbramSoft (Pvt) Ltd**, I contribute to learning products including Surah Games and Lokvirsa. My work spans FastAPI services, SQLAlchemy models, authentication and learner-progress features, with testing and frontend integration as part of delivery.
 
