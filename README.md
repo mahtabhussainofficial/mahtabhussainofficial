@@ -43,26 +43,26 @@ I contribute to web features for learning products, working across Python APIs, 
     <td width="50%" valign="top">
       <h3>💬 <a href="https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform">Gupshup</a></h3>
       <p><strong>Social platform · Full-stack application</strong></p>
-      <p>Server-rendered pages and a JSON API in one FastAPI app, with JWT authentication, permission controls, and PostgreSQL-backed data.</p>
+      <p>Full-stack social app with server-rendered pages, a JSON API, JWT authentication, and PostgreSQL.</p>
       <p>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square" alt="SQLAlchemy" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/FastAPI-80FF00?style=flat-square&amp;labelColor=171a14&amp;logo=fastapi&amp;logoColor=80FF00" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/PostgreSQL-80FF00?style=flat-square&amp;labelColor=171a14&amp;logo=postgresql&amp;logoColor=80FF00" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/SQLAlchemy-80FF00?style=flat-square&amp;labelColor=171a14" alt="SQLAlchemy" />
+        <img src="https://img.shields.io/badge/Docker-80FF00?style=flat-square&amp;labelColor=171a14&amp;logo=docker&amp;logoColor=80FF00" alt="Docker" />
       </p>
-      <p><a href="https://gupshup.blacktree-a2b26761.centralindia.azurecontainerapps.io/">↗ Live demo</a> · <a href="https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform">Source code</a></p>
+      <p><a href="https://gupshup.blacktree-a2b26761.centralindia.azurecontainerapps.io/"><img src="https://img.shields.io/badge/Live%20demo-Open-80FF00?style=for-the-badge&amp;labelColor=171a14" alt="Open live demo" /></a> <a href="https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform"><img src="https://img.shields.io/badge/Source%20code-GitHub-80FF00?style=for-the-badge&amp;labelColor=171a14" alt="View source code on GitHub" /></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>📊 <a href="https://github.com/mahtabhussainofficial/business-expense-tracker">Business Expense Tracker</a></h3>
       <p><strong>Business finance · Role-based access</strong></p>
       <p>Track company-scoped income and expenses with Admin and Staff roles, category charts, and CSV exports.</p>
       <p>
-        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&amp;logo=flask&amp;logoColor=white" alt="Flask" />
-        <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square" alt="SQLAlchemy" />
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" />
-        <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&amp;logo=chartdotjs&amp;logoColor=white" alt="Chart.js" />
+        <img src="https://img.shields.io/badge/Flask-80FF00?style=flat-square&amp;labelColor=171a14&amp;logo=flask&amp;logoColor=80FF00" alt="Flask" />
+        <img src="https://img.shields.io/badge/SQLAlchemy-80FF00?style=flat-square&amp;labelColor=171a14" alt="SQLAlchemy" />
+        <img src="https://img.shields.io/badge/SQLite-80FF00?style=flat-square&amp;labelColor=171a14&amp;logo=sqlite&amp;logoColor=80FF00" alt="SQLite" />
+        <img src="https://img.shields.io/badge/Chart.js-80FF00?style=flat-square&amp;labelColor=171a14&amp;logo=chartdotjs&amp;logoColor=80FF00" alt="Chart.js" />
       </p>
-      <p><a href="https://github.com/mahtabhussainofficial/business-expense-tracker">Source code ↗</a></p>
+      <p><a href="https://github.com/mahtabhussainofficial/business-expense-tracker"><img src="https://img.shields.io/badge/Source%20code-GitHub-80FF00?style=for-the-badge&amp;labelColor=171a14" alt="View source code on GitHub" /></a></p>
     </td>
   </tr>
   <tr>
@@ -71,22 +71,22 @@ I contribute to web features for learning products, working across Python APIs, 
       <p><strong>Data analysis · Property trends</strong></p>
       <p>Clean and explore property data in Python notebooks, then communicate findings through visualizations and a report.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
-        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
-        <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter" />
+        <img src="https://img.shields.io/badge/Python-80FF00?style=flat-square&amp;labelColor=171a14&amp;logo=python&amp;logoColor=80FF00" alt="Python" />
+        <img src="https://img.shields.io/badge/Pandas-80FF00?style=flat-square&amp;labelColor=171a14&amp;logo=pandas&amp;logoColor=80FF00" alt="Pandas" />
+        <img src="https://img.shields.io/badge/NumPy-80FF00?style=flat-square&amp;labelColor=171a14&amp;logo=numpy&amp;logoColor=80FF00" alt="NumPy" />
+        <img src="https://img.shields.io/badge/Jupyter-80FF00?style=flat-square&amp;labelColor=171a14&amp;logo=jupyter&amp;logoColor=80FF00" alt="Jupyter" />
       </p>
-      <p><a href="https://github.com/mahtabhussainofficial/Real-Estate-Analysis">Source code ↗</a></p>
+      <p><a href="https://github.com/mahtabhussainofficial/Real-Estate-Analysis"><img src="https://img.shields.io/badge/Source%20code-GitHub-80FF00?style=for-the-badge&amp;labelColor=171a14" alt="View source code on GitHub" /></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🗂️ <a href="https://github.com/mahtabhussainofficial/smart-file-organizer">Smart File Organizer</a></h3>
       <p><strong>Python utility · File management</strong></p>
       <p>Organize files by extension and keep a log of the operations performed.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Logging-444444?style=flat-square" alt="Logging" />
+        <img src="https://img.shields.io/badge/Python-80FF00?style=flat-square&amp;labelColor=171a14&amp;logo=python&amp;logoColor=80FF00" alt="Python" />
+        <img src="https://img.shields.io/badge/Logging-80FF00?style=flat-square&amp;labelColor=171a14" alt="Logging" />
       </p>
-      <p><a href="https://github.com/mahtabhussainofficial/smart-file-organizer">Source code ↗</a></p>
+      <p><a href="https://github.com/mahtabhussainofficial/smart-file-organizer"><img src="https://img.shields.io/badge/Source%20code-GitHub-80FF00?style=for-the-badge&amp;labelColor=171a14" alt="View source code on GitHub" /></a></p>
     </td>
   </tr>
 </table>
