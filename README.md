@@ -41,27 +41,52 @@ I contribute to web features for learning products, working across Python APIs, 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform">Gupshup</a></h3>
-      <p>A social platform with server-rendered pages and a JSON API in one FastAPI application. Includes JWT authentication, permissions, and PostgreSQL-backed data.</p>
-      <p><strong>FastAPI · PostgreSQL · SQLAlchemy · Jinja2 · JavaScript · Docker</strong></p>
-      <p><a href="https://gupshup.blacktree-a2b26761.centralindia.azurecontainerapps.io/">View the live app</a></p>
+      <h3>💬 <a href="https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform">Gupshup</a></h3>
+      <p><strong>Social platform · Full-stack application</strong></p>
+      <p>Server-rendered pages and a JSON API in one FastAPI app, with JWT authentication, permission controls, and PostgreSQL-backed data.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square" alt="SQLAlchemy" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+      </p>
+      <p><a href="https://gupshup.blacktree-a2b26761.centralindia.azurecontainerapps.io/">↗ Live demo</a> · <a href="https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform">Source code</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/mahtabhussainofficial/business-expense-tracker">Business Expense Tracker</a></h3>
-      <p>A Flask app for company-scoped income and expenses, with Admin and Staff access, category charts, and CSV exports.</p>
-      <p><strong>Flask · SQLAlchemy · SQLite · Jinja2 · Chart.js</strong></p>
+      <h3>📊 <a href="https://github.com/mahtabhussainofficial/business-expense-tracker">Business Expense Tracker</a></h3>
+      <p><strong>Business finance · Role-based access</strong></p>
+      <p>Track company-scoped income and expenses with Admin and Staff roles, category charts, and CSV exports.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&amp;logo=flask&amp;logoColor=white" alt="Flask" />
+        <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square" alt="SQLAlchemy" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" />
+        <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&amp;logo=chartdotjs&amp;logoColor=white" alt="Chart.js" />
+      </p>
+      <p><a href="https://github.com/mahtabhussainofficial/business-expense-tracker">Source code ↗</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/mahtabhussainofficial/Real-Estate-Analysis">Real Estate Data Analysis</a></h3>
-      <p>A data-analysis project using Python notebooks to clean property data, explore trends, and present findings with charts and a report.</p>
-      <p><strong>Python · Pandas · NumPy · Matplotlib · Jupyter</strong></p>
+      <h3>🏠 <a href="https://github.com/mahtabhussainofficial/Real-Estate-Analysis">Real Estate Data Analysis</a></h3>
+      <p><strong>Data analysis · Property trends</strong></p>
+      <p>Clean and explore property data in Python notebooks, then communicate findings through visualizations and a report.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
+        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
+        <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter" />
+      </p>
+      <p><a href="https://github.com/mahtabhussainofficial/Real-Estate-Analysis">Source code ↗</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/mahtabhussainofficial/smart-file-organizer">Smart File Organizer</a></h3>
-      <p>A practical Python script that sorts files by extension and logs the operations it performs.</p>
-      <p><strong>Python · File handling · Logging</strong></p>
+      <h3>🗂️ <a href="https://github.com/mahtabhussainofficial/smart-file-organizer">Smart File Organizer</a></h3>
+      <p><strong>Python utility · File management</strong></p>
+      <p>Organize files by extension and keep a log of the operations performed.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Logging-444444?style=flat-square" alt="Logging" />
+      </p>
+      <p><a href="https://github.com/mahtabhussainofficial/smart-file-organizer">Source code ↗</a></p>
     </td>
   </tr>
 </table>
