@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330" role="img" aria-labelledby="flowTitle flowDesc">
-  <title id="flowTitle">How Mehtab Hussain builds a full-stack web feature</title>
-  <desc id="flowDesc">A five-step full-stack workflow: responsive frontend interfaces, a Python FastAPI or Flask API, relational PostgreSQL data, automated Pytest quality checks, and Docker and Azure deployment.</desc>
+  <title id="flowTitle">How Mehtab Hussain approaches a full-stack problem</title>
+  <desc id="flowDesc">A five-step workflow: understand the user problem and edge cases, plan the UI, API, and data, build the feature across the stack, verify behavior with tests, and deliver it with clear documentation.</desc>
 
   <defs>
     <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1">
@@ -13,12 +13,29 @@
     </radialGradient>
   </defs>
 
+  <style>
+    .step-marker {
+      animation: step-focus 5s ease-in-out infinite;
+    }
+    .step-2 { animation-delay: 1s; }
+    .step-3 { animation-delay: 2s; }
+    .step-4 { animation-delay: 3s; }
+    .step-5 { animation-delay: 4s; }
+    @keyframes step-focus {
+      0%, 15%, 100% { fill: #0C0C0C; stroke-width: 1.6; }
+      7% { fill: #243719; stroke-width: 2.8; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .step-marker { animation: none; }
+    }
+  </style>
+
   <rect width="800" height="330" rx="18" fill="#080808" />
   <rect x="0.75" y="0.75" width="798.5" height="328.5" rx="17.25" fill="none" stroke="#1F1F1F" />
   <ellipse cx="400" cy="165" rx="430" ry="180" fill="url(#flowGlow)" />
 
   <g font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif">
-    <text x="40" y="42" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#80FF00">FULL-STACK DELIVERY PIPELINE</text>
+    <text x="40" y="42" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#80FF00">FROM PROBLEM TO DELIVERY</text>
     <text x="760" y="42" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#5E5E5E">05 STEPS</text>
     <line x1="40" y1="56" x2="760" y2="56" stroke="#1C1C1C" />
   </g>
@@ -26,34 +43,34 @@
   <line x1="40" y1="72" x2="40" y2="296" stroke="url(#rail)" stroke-width="2" />
 
   <g font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif">
-    <circle cx="40" cy="88" r="14" fill="#0C0C0C" stroke="#80FF00" stroke-width="1.6" />
+    <circle class="step-marker step-1" cx="40" cy="88" r="14" fill="#0C0C0C" stroke="#80FF00" stroke-width="1.6" />
     <text x="40" y="92" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#80FF00">01</text>
-    <text x="70" y="93" font-size="16" font-weight="700" fill="#F4F4F4">Frontend</text>
-    <text x="250" y="93" font-size="12.5" fill="#9A9A9A">Responsive interfaces</text>
-    <text x="760" y="93" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#80FF00">HTML · CSS · JS · Jinja2</text>
+    <text x="70" y="93" font-size="16" font-weight="700" fill="#F4F4F4">Understand</text>
+    <text x="250" y="93" font-size="12.5" fill="#9A9A9A">Users · goals · edge cases</text>
+    <text x="760" y="93" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#80FF00">Clarify before coding</text>
 
-    <circle cx="40" cy="140" r="14" fill="#0C0C0C" stroke="#80FF00" stroke-width="1.6" />
+    <circle class="step-marker step-2" cx="40" cy="140" r="14" fill="#0C0C0C" stroke="#80FF00" stroke-width="1.6" />
     <text x="40" y="144" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#80FF00">02</text>
-    <text x="70" y="145" font-size="16" font-weight="700" fill="#F4F4F4">API</text>
-    <text x="250" y="145" font-size="12.5" fill="#9A9A9A">REST endpoints and auth</text>
-    <text x="760" y="145" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#80FF00">FastAPI · Flask · Pydantic</text>
+    <text x="70" y="145" font-size="16" font-weight="700" fill="#F4F4F4">Plan &amp; choose</text>
+    <text x="250" y="145" font-size="12.5" fill="#9A9A9A">Map UI · API · data</text>
+    <text x="760" y="145" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#80FF00">FastAPI · Flask · SQL</text>
 
-    <circle cx="40" cy="192" r="14" fill="#0C0C0C" stroke="#80FF00" stroke-width="1.6" />
+    <circle class="step-marker step-3" cx="40" cy="192" r="14" fill="#0C0C0C" stroke="#80FF00" stroke-width="1.6" />
     <text x="40" y="196" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#80FF00">03</text>
-    <text x="70" y="197" font-size="16" font-weight="700" fill="#F4F4F4">Data</text>
-    <text x="250" y="197" font-size="12.5" fill="#9A9A9A">Relational models</text>
-    <text x="760" y="197" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#80FF00">PostgreSQL · SQLAlchemy</text>
+    <text x="70" y="197" font-size="16" font-weight="700" fill="#F4F4F4">Build</text>
+    <text x="250" y="197" font-size="12.5" fill="#9A9A9A">Connect UI · API · models</text>
+    <text x="760" y="197" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#80FF00">JavaScript · SQLAlchemy</text>
 
-    <circle cx="40" cy="244" r="14" fill="#0C0C0C" stroke="#80FF00" stroke-width="1.6" />
+    <circle class="step-marker step-4" cx="40" cy="244" r="14" fill="#0C0C0C" stroke="#80FF00" stroke-width="1.6" />
     <text x="40" y="248" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#80FF00">04</text>
-    <text x="70" y="249" font-size="16" font-weight="700" fill="#F4F4F4">Quality</text>
-    <text x="250" y="249" font-size="12.5" fill="#9A9A9A">Automated tests</text>
+    <text x="70" y="249" font-size="16" font-weight="700" fill="#F4F4F4">Verify</text>
+    <text x="250" y="249" font-size="12.5" fill="#9A9A9A">Test flows · errors · regressions</text>
     <text x="760" y="249" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#80FF00">Pytest · Postman · Git</text>
 
-    <circle cx="40" cy="296" r="14" fill="#0C0C0C" stroke="#80FF00" stroke-width="1.6" />
+    <circle class="step-marker step-5" cx="40" cy="296" r="14" fill="#0C0C0C" stroke="#80FF00" stroke-width="1.6" />
     <text x="40" y="300" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#80FF00">05</text>
-    <text x="70" y="301" font-size="16" font-weight="700" fill="#F4F4F4">Ship</text>
-    <text x="250" y="301" font-size="12.5" fill="#9A9A9A">Production deployment</text>
+    <text x="70" y="301" font-size="16" font-weight="700" fill="#F4F4F4">Deliver</text>
+    <text x="250" y="301" font-size="12.5" fill="#9A9A9A">Document · deploy · iterate</text>
     <text x="760" y="301" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#80FF00">Docker · Azure · Actions</text>
   </g>
 
