@@ -31,7 +31,7 @@ I'm strengthening my skills in **Python and web application development** while 
 I start by understanding **who the feature is for, what problem it solves, and what success looks like**. Before coding, I clarify the expected behavior, inspect the existing flow, and consider validation, permissions, and edge cases so the solution addresses the actual need—not just the first symptom.
 
 <p align="center">
-  <img src="./assets/full-stack-flow.svg" width="100%" alt="Animated five-step workflow: understand, plan, build, verify, and deliver a full-stack feature" />
+  <a href="https://mahtabhussain.vercel.app/"><img src="./assets/full-stack-flow.svg" width="100%" alt="Animated five-step workflow: understand, plan, build, verify, and deliver a full-stack feature" /></a>
 </p>
 
 1. **Understand the problem:** Break the request into user needs, expected outcomes, and edge cases; check how it fits the existing application.
