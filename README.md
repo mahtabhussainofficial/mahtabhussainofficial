@@ -118,11 +118,6 @@ I start by understanding **who the feature is for, what problem it solves, and w
   <img src="https://streak-stats.demolab.com?user=mahtabhussainofficial&amp;hide_border=true&amp;background=0A0A0A&amp;ring=80FF00&amp;fire=80FF00&amp;currStreakNum=FFFFFF&amp;currStreakLabel=80FF00&amp;sideNums=FFFFFF&amp;sideLabels=D6D6D6&amp;dates=8A8A8A" alt="Mehtab Hussain's GitHub contribution streak" />
 </p>
 
-<p align="center"><strong>Contribution calendar</strong></p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mahtabhussainofficial/mahtabhussainofficial/output-3d-contrib/profile-cyan-animate.svg" width="100%" alt="Mehtab Hussain's animated 3D GitHub contribution calendar" />
-</p>
-
 <p align="center"><strong>Contribution snake</strong></p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/mahtabhussainofficial/mahtabhussainofficial/output/github-snake-dark.svg" width="100%" alt="Animated snake following Mehtab Hussain's GitHub contributions" />
