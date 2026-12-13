@@ -26,16 +26,6 @@ As a **Web Developer Intern at AbramSoft**, I contribute to digital learning pro
 
 I'm strengthening my skills in **Python and web application development** while exploring **AI/ML fundamentals**.
 
-## What I'm working on
-
-### Web Developer Intern · AbramSoft (Pvt) Ltd
-
-I contribute to web features for learning products, working across Python APIs, database models, and the pages that use them.
-
-- **Surah Games:** Shipped backend features for authentication, score tracking, and dashboard statistics.
-- **Lokvirsa Kids Zone:** Built content endpoints and learner-progress logic for a Punjabi-language learning platform.
-- **Across both:** Work with FastAPI routes, SQLAlchemy models, and frontend pages; test changes and collaborate through Git and GitHub.
-
 ## How I work
 
 I start by understanding **who the feature is for, what problem it solves, and what success looks like**. Before coding, I clarify the expected behavior, inspect the existing flow, and consider validation, permissions, and edge cases so the solution addresses the actual need—not just the first symptom.
@@ -121,34 +111,6 @@ I start by understanding **who the feature is for, what problem it solves, and w
 
 - **BS Computer Science** — Virtual University of Pakistan *(in progress)*
 - **Intermediate in Computer Science** — Govt. Graduate College of Science
-
-## Certifications
-
-- **CS50P: Introduction to Programming with Python** — Harvard University · [Problem sets](https://github.com/mahtabhussainofficial/CS50_python_practice_sets)
-- **Responsive Web Design** — freeCodeCamp · [Course projects](https://github.com/mahtabhussainofficial/freecodecamp-responsive-web-design)
-- **Introduction to Data Science** — Cisco Networking Academy
-
-## Languages
-
-English · Urdu · Punjabi
-
-## Frequently Asked Questions
-
-### Who is Mehtab Hussain?
-
-Mehtab Hussain is a full-stack web developer based in Lahore, Pakistan. He builds database-backed web applications and contributes to learning products at AbramSoft.
-
-### What technologies does Mehtab work with?
-
-He works with Python, FastAPI, Flask, JavaScript, React, SQLAlchemy, PostgreSQL, and SQLite across backend APIs, databases, and web interfaces.
-
-### What projects has Mehtab built?
-
-Selected projects include [Gupshup](https://github.com/mahtabhussainofficial/Gupshup-Social-media-platform), a full-stack social platform, and a [Business Expense Tracker](https://github.com/mahtabhussainofficial/business-expense-tracker). See the [project section above](#selected-projects) for more.
-
-### Is Mehtab available for remote work?
-
-Yes. Mehtab is open to full-time, remote, and contract web development opportunities. [Get in touch by email](mailto:mahtabhussainofficial@gmail.com) or connect on [LinkedIn](https://linkedin.com/in/mehtab--hussain).
 
 ## GitHub activity
 
