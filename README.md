@@ -7,9 +7,9 @@ I build web applications from the ground up: the interface people see, the API b
 ## Featured Projects
 
 - **[Gupshup Community](https://github.com/mahtabhussainofficial/Gupshup-community)**: full-stack developer community platform, live on Azure. FastAPI, PostgreSQL, Pytest, GitHub Actions.
-- **LokVirsa**: Punjabi learning platform for kids in three scripts (Shahmukhi, Gurmukhi, Roman Punjabi). Next.js, FastAPI, PostgreSQL, Supabase. In progress. <!-- TODO: add link -->
+- **[LokVirsa](https://github.com/mahtabhussainofficial/LokVirsa)**: Punjabi learning platform for kids in three scripts (Shahmukhi, Gurmukhi, Roman Punjabi). Next.js, FastAPI, PostgreSQL, Supabase. In progress.
 - **[Dispatch: Bulk Email Sender](https://github.com/mahtabhussainofficial/email-automation-system)**: bulk email automation tool built with FastAPI.
-- **ServeFlow**: POS and operations admin panel for restaurants. <!-- TODO: add link -->
+- **[ServeFlow](https://github.com/mahtabhussainofficial/serveFlow-restaurant-POS-Ops)**: POS and operations admin panel for restaurants.
 
 ## Tech Stack
 
